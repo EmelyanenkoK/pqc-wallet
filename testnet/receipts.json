@@ -1,0 +1,63 @@
+{
+  "network": "TON testnet",
+  "wallet": "kQDU52R5t7-EgzkLN0z2aP3BfKMSk6YqLQnKk2WrZLtjgi3c",
+  "jettonMaster": "kQBJpJ70ghKYRTqvM6k1fQtsKSow_boGUGv_dBh9tTiB6dGq",
+  "recipientOwner": "kQAqMzRg8gDZznOLNKpZ7LQG0-urHbaC3f51V4mCQ-0j-k5W",
+  "codeHash": "22eb714b6de252f93328dbe43b0c797edfa084f29f70f06650419f1b6a8dd7ff",
+  "commands": [
+    {
+      "seq": 0,
+      "operation": "send-to-self",
+      "hash": "1fb861df51b79f8c8047174fc73141a751d39d4956878f1c3a112c6bbe80637d",
+      "gas": 12205,
+      "exit": 0,
+      "actionResult": 0,
+      "destination": "kQDU52R5t7-EgzkLN0z2aP3BfKMSk6YqLQnKk2WrZLtjgi3c",
+      "externalBocBytes": 7948
+    },
+    {
+      "seq": 1,
+      "operation": "deploy-jetton",
+      "hash": "678b9f3182610b75347500fc4e6ba6f6d83806999bbb5d0dd377cd87b2ace74f",
+      "gas": 12205,
+      "exit": 0,
+      "actionResult": 0,
+      "destination": "kQBJpJ70ghKYRTqvM6k1fQtsKSow_boGUGv_dBh9tTiB6dGq",
+      "externalBocBytes": 9519
+    },
+    {
+      "seq": 2,
+      "operation": "mint",
+      "hash": "cd2e7fd63ac79999ae41cd1f928dc257db515ff4c7b811ee32050266b60992f5",
+      "gas": 12205,
+      "exit": 0,
+      "actionResult": 0,
+      "destination": "kQBJpJ70ghKYRTqvM6k1fQtsKSow_boGUGv_dBh9tTiB6dGq",
+      "externalBocBytes": 8307
+    },
+    {
+      "seq": 3,
+      "operation": "transfer",
+      "hash": "58ea18c299f6d69cfd0c4729d40031351921210f7aa6f900ca3caf031e77639d",
+      "gas": 12205,
+      "exit": 0,
+      "actionResult": 0,
+      "destination": "kQDUF5uWl04YofzY7i81kF_APqK6mc8hlEq2PUm2fC6-gVHk",
+      "externalBocBytes": 7282
+    }
+  ],
+  "balances": {
+    "sender": {
+      "jettonWallet": "kQDUF5uWl04YofzY7i81kF_APqK6mc8hlEq2PUm2fC6-gVHk",
+      "owner": "kQDU52R5t7-EgzkLN0z2aP3BfKMSk6YqLQnKk2WrZLtjgi3c",
+      "PQT": 75
+    },
+    "recipient": {
+      "jettonWallet": "kQAq_cJ34qT6SBp9g-iKXUcO0vi4aFs8zTrKJgDD9OgVkSHK",
+      "owner": "kQAqMzRg8gDZznOLNKpZ7LQG0-urHbaC3f51V4mCQ-0j-k5W",
+      "PQT": 25
+    }
+  },
+  "deploy": "7f0bfc352d82301aae289f463f449a9a829df197b552e5270715d842863eb797",
+  "totalSupplyPQT": 100
+}

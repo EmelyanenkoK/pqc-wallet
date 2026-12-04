@@ -1,0 +1,197 @@
+{
+  "radix": 64,
+  "keysPerSlot": 4,
+  "configBlock": 109640925,
+  "baseline": "rep",
+  "acton": "1.2.1",
+  "policy": "receipt",
+  "specializedEntry": true,
+  "rawEncoding": "signed network i32, 267-bit standard address, 138-bit command, 3 zero bits",
+  "compactAndPartsEncoding": "sign-extended network i35, 267-bit standard address, 138-bit command",
+  "partsCompatible": "cell descriptors 006d, 437 data bits, terminator 100",
+  "digest512": "first 32 bytes",
+  "cases": [
+    {
+      "profile": "blake",
+      "linkedCodeHash": "3189190b408b58b4fbe5b4bade7be6737ea5443d1029653916e3d31c1f5bea8d",
+      "minimumCredit": 10313,
+      "gasSuccessfulHit": 11591,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHEXT 2",
+          "gas": 37
+        }
+      ]
+    },
+    {
+      "profile": "compact-fastsha",
+      "linkedCodeHash": "7bf05d104b2f1971473e2c26eb4cb2c735230c83dfdae65a26c9b7ee832c63d4",
+      "minimumCredit": 10260,
+      "gasSuccessfulHit": 11538,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "SHA256U",
+          "gas": 26
+        }
+      ]
+    },
+    {
+      "profile": "compact-keccak",
+      "linkedCodeHash": "eb3f7bbab3f9512d76fe04391c00f0d75a3e77453c4abc0c94c5c98ad84c4efe",
+      "minimumCredit": 10266,
+      "gasSuccessfulHit": 11544,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHEXT 3",
+          "gas": 40
+        }
+      ]
+    },
+    {
+      "profile": "hashsu",
+      "linkedCodeHash": "4ef448c873cbaa72939228f3676a8871d3997d2db24660fe2380519085c2807d",
+      "minimumCredit": 10760,
+      "gasSuccessfulHit": 12038,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHSU",
+          "gas": 526
+        }
+      ]
+    },
+    {
+      "profile": "keccak",
+      "linkedCodeHash": "61f27037813d714692fedbf03a0e9daa4e1b4a929b3a798bd22e14d95a5e5875",
+      "minimumCredit": 10290,
+      "gasSuccessfulHit": 11568,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHEXT 3",
+          "gas": 40
+        }
+      ]
+    },
+    {
+      "profile": "keccak512",
+      "linkedCodeHash": "afbf2f92a730608e91395573050fe91f78e2fc7fd8a133147f7884281086265c",
+      "minimumCredit": 10320,
+      "gasSuccessfulHit": 11598,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHEXT 4",
+          "gas": 44
+        }
+      ]
+    },
+    {
+      "profile": "parts-compatible",
+      "linkedCodeHash": "892f8295ae97dfd81a777dbf0bb62bb5f617612c6e6df3019b4726b760c65f26",
+      "minimumCredit": 10303,
+      "gasSuccessfulHit": 11581,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHEXT 0",
+          "gas": 39
+        }
+      ]
+    },
+    {
+      "profile": "parts-compatible-literal",
+      "linkedCodeHash": "4e435214be5398c9d7d3c469412fc6282c0bbfeb08160c08877eff2c332028ad",
+      "minimumCredit": 10265,
+      "gasSuccessfulHit": 11543,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHEXT 0",
+          "gas": 39
+        }
+      ]
+    },
+    {
+      "profile": "parts-keccak",
+      "linkedCodeHash": "2ed37f76dc9bcdc95641b8901397028f75e346541fc40a2bb3105c883fc13167",
+      "minimumCredit": 10214,
+      "gasSuccessfulHit": 11564,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHEXT 3",
+          "gas": 42
+        }
+      ]
+    },
+    {
+      "profile": "parts-sha256",
+      "linkedCodeHash": "ec795b8bfee45bc8418282bbf117284fb474701edb5fa2b2f00bc723a63e25b8",
+      "minimumCredit": 10210,
+      "gasSuccessfulHit": 11560,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHEXT 0",
+          "gas": 38
+        }
+      ]
+    },
+    {
+      "profile": "rawsha",
+      "linkedCodeHash": "41ab671a66de27d749b5b7b760914e562dae3c528691fb93dcc71237b0e39094",
+      "minimumCredit": 10284,
+      "gasSuccessfulHit": 11562,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "SHA256U",
+          "gas": 26
+        }
+      ]
+    },
+    {
+      "profile": "rep",
+      "linkedCodeHash": "6337370b5ef08fa8753a5192310374c84ed961e94be32791a4cfca6ee1ec6800",
+      "minimumCredit": 10234,
+      "gasSuccessfulHit": 11584,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHBU",
+          "gas": 26
+        }
+      ]
+    },
+    {
+      "profile": "sha256",
+      "linkedCodeHash": "9e0c5a9ccd10e8e7eeb1f2000e7a486048bb1bd1f0f7982006aebcbd6b1289c3",
+      "minimumCredit": 10286,
+      "gasSuccessfulHit": 11564,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHEXT 0",
+          "gas": 36
+        }
+      ]
+    },
+    {
+      "profile": "sha512",
+      "linkedCodeHash": "3f9725797b3d80429c7371579b6ca20be8b6a9d152d937d72016ec76e221b178",
+      "minimumCredit": 10314,
+      "gasSuccessfulHit": 11592,
+      "depthReads": 45,
+      "digestOpcodes": [
+        {
+          "opcode": "HASHEXT 1",
+          "gas": 38
+        }
+      ]
+    }
+  ]
+}

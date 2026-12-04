@@ -1,0 +1,5 @@
+   Compiling contracts
+   Compiling Probe
+    Finished in 13.422823ms
+    Finished in 13.996482ms
+Passed 47 packing vectors, 68 checksum vectors, 45 single-digit mismatches, 12 exotic-group cases and 6 out-of-range depths.

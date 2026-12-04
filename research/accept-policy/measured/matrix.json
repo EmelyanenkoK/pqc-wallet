@@ -1,0 +1,732 @@
+[
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "strict",
+    "linked": true,
+    "hit": 9983,
+    "cross": 9983,
+    "total": 10875,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "strict",
+    "linked": false,
+    "hit": 10155,
+    "cross": 10155,
+    "total": 11047,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "expiry",
+    "linked": true,
+    "hit": 9853,
+    "cross": 9853,
+    "total": 10941,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9853,
+      "gas": 11143,
+      "fee": "19116469"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "expiry",
+    "linked": false,
+    "hit": 10025,
+    "cross": 10025,
+    "total": 11113,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10025,
+      "gas": 11315,
+      "fee": "18281268"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "order",
+    "linked": true,
+    "hit": 10045,
+    "cross": 10045,
+    "total": 11243,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "order",
+    "linked": false,
+    "hit": 10217,
+    "cross": 10217,
+    "total": 11305,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "both",
+    "linked": true,
+    "hit": 9915,
+    "cross": 9915,
+    "total": 11127,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9915,
+      "gas": 11219,
+      "fee": "20814868"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "both",
+    "linked": false,
+    "hit": 10087,
+    "cross": 10087,
+    "total": 11299,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10087,
+      "gas": 11391,
+      "fee": "19133002"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "receipt",
+    "linked": true,
+    "hit": 9775,
+    "cross": 9775,
+    "total": 11053,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9775,
+      "gas": 11145,
+      "fee": "18269935"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "receipt",
+    "linked": false,
+    "hit": 9947,
+    "cross": 9947,
+    "total": 11225,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11317,
+      "fee": "21668069"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "receipt-word",
+    "linked": true,
+    "hit": 9809,
+    "cross": 9809,
+    "total": 11029,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9809,
+      "gas": 11121,
+      "fee": "19115002"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "receipt-word",
+    "linked": false,
+    "hit": 9981,
+    "cross": 9981,
+    "total": 11201,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9981,
+      "gas": 11293,
+      "fee": "19126469"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "strict",
+    "linked": true,
+    "hit": 10178,
+    "cross": 10178,
+    "total": 11060,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "both",
+    "linked": true,
+    "hit": 10110,
+    "cross": 10110,
+    "total": 11514,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10110,
+      "gas": 11606,
+      "fee": "11789735"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "expiry",
+    "linked": true,
+    "hit": 10048,
+    "cross": 10048,
+    "total": 11126,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10048,
+      "gas": 11328,
+      "fee": "11771202"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "receipt",
+    "linked": true,
+    "hit": 9970,
+    "cross": 9970,
+    "total": 11128,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9970,
+      "gas": 11330,
+      "fee": "12191335"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "receipt-word",
+    "linked": true,
+    "hit": 10004,
+    "cross": 10004,
+    "total": 11334,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10004,
+      "gas": 11426,
+      "fee": "12197735"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 4,
+    "policy": "strict",
+    "linked": true,
+    "hit": 10442,
+    "cross": 10442,
+    "total": 11516,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 4,
+    "policy": "both",
+    "linked": true,
+    "hit": 10374,
+    "cross": 10374,
+    "total": 11706,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10374,
+      "gas": 11798,
+      "fee": "10626802"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 4,
+    "policy": "expiry",
+    "linked": true,
+    "hit": 10312,
+    "cross": 10312,
+    "total": 11582,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10312,
+      "gas": 11674,
+      "fee": "11458536"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 4,
+    "policy": "receipt",
+    "linked": true,
+    "hit": 10234,
+    "cross": 10234,
+    "total": 11584,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10234,
+      "gas": 11676,
+      "fee": "11458669"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 4,
+    "policy": "receipt-word",
+    "linked": true,
+    "hit": 10268,
+    "cross": 10268,
+    "total": 11616,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10268,
+      "gas": 11708,
+      "fee": "12720802"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 64,
+    "policy": "strict",
+    "linked": true,
+    "hit": 10988,
+    "cross": 10988,
+    "total": 11880,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 64,
+    "policy": "both",
+    "linked": true,
+    "hit": 10920,
+    "cross": 10920,
+    "total": 12132,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10920,
+      "gas": 12224,
+      "fee": "12083735"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 64,
+    "policy": "expiry",
+    "linked": true,
+    "hit": 10858,
+    "cross": 10858,
+    "total": 11946,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10858,
+      "gas": 12148,
+      "fee": "11658669"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 64,
+    "policy": "receipt",
+    "linked": true,
+    "hit": 10780,
+    "cross": 10780,
+    "total": 12058,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10780,
+      "gas": 12150,
+      "fee": "12498802"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 64,
+    "policy": "receipt-word",
+    "linked": true,
+    "hit": 10814,
+    "cross": 10814,
+    "total": 12034,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10814,
+      "gas": 12126,
+      "fee": "12077202"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "cache-strict",
+    "linked": true,
+    "hit": 9970,
+    "cross": 9970,
+    "total": 10918,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "cache-expiry",
+    "linked": true,
+    "hit": 9858,
+    "cross": 9858,
+    "total": 11038,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9858,
+      "gas": 11130,
+      "fee": "12598002"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "cache-both",
+    "linked": true,
+    "hit": 9920,
+    "cross": 9920,
+    "total": 11344,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9920,
+      "gas": 11436,
+      "fee": "11778402"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "cache-receipt",
+    "linked": true,
+    "hit": 9780,
+    "cross": 9780,
+    "total": 11040,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9780,
+      "gas": 11132,
+      "fee": "12178135"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "cache-receipt-word",
+    "linked": true,
+    "hit": 9814,
+    "cross": 9814,
+    "total": 11146,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9814,
+      "gas": 11348,
+      "fee": "10932535"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "receipt-lazy",
+    "linked": true,
+    "hit": 9809,
+    "cross": 9809,
+    "total": 11027,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9809,
+      "gas": 11119,
+      "fee": "19961536"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "receipt-lazy",
+    "linked": false,
+    "hit": 9981,
+    "cross": 9981,
+    "total": 11199,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9981,
+      "gas": 11291,
+      "fee": "17433002"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "receipt-head",
+    "linked": true,
+    "hit": 9765,
+    "cross": 9765,
+    "total": 10983,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9765,
+      "gas": 11075,
+      "fee": "18265268"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "receipt-head",
+    "linked": false,
+    "hit": 9937,
+    "cross": 9937,
+    "total": 11155,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9937,
+      "gas": 11247,
+      "fee": "16583402"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "receipt-commit",
+    "linked": true,
+    "hit": 9775,
+    "cross": 9775,
+    "total": 11679,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9775,
+      "gas": 11100,
+      "fee": "19960269"
+    }
+  },
+  {
+    "radix": 128,
+    "keys": 64,
+    "policy": "receipt-commit",
+    "linked": false,
+    "hit": 9947,
+    "cross": 9947,
+    "total": 11851,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11272,
+      "fee": "19125069"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "receipt-head",
+    "linked": true,
+    "hit": 9960,
+    "cross": 9960,
+    "total": 11288,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9960,
+      "gas": 11380,
+      "fee": "12194669"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 4,
+    "policy": "receipt-head",
+    "linked": true,
+    "hit": 10224,
+    "cross": 10224,
+    "total": 11570,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 10224,
+      "gas": 11662,
+      "fee": "11877736"
+    }
+  },
+  {
+    "radix": 64,
+    "keys": 1,
+    "policy": "cache-receipt-head",
+    "linked": true,
+    "hit": 9770,
+    "cross": 9770,
+    "total": 11100,
+    "expired": {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9770,
+      "gas": 11302,
+      "fee": "11769469"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+[package]
+name = "accept-policy-research"
+description = "Paid receipts for authenticated one-time wallet keys"
+version = "0.1.0"
+license = "MIT"
+[toolchain]
+acton = "1.2.1"
+[contracts.Cached128]
+src = "Receipt128.tolk"

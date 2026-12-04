@@ -1,0 +1,802 @@
+off │ instruction
+────┼───────────────────────────────────────
+0   │ SETCP 0
+16  │ DUP
+24  │ EQINT -1
+40  │ IFNOTJMPREF { // 39751983FB0876B74B1915F8E4E25F34522C8E3EB32BA321A52E0AC4FD115172 offset 0
+0   │     SETCP 0
+16  │     DICTPUSHCONST 19 [
+    │         0 => { // 089A36774D57DD96E056278CFB67A7ECBEB34721A588021CDA9A7DBFBD47497B
+8   │             INMSG_BOUNCED
+24  │             THROWIF_SHORT 0
+40  │             DUP
+48  │             SEMPTY
+64  │             PUSHCONT_SHORT { // 089A36774D57DD96E056278CFB67A7ECBEB34721A588021CDA9A7DBFBD47497B offset 68
+72  │                 DROP
+    │             }
+80  │             IFJMP
+88  │             LDU 32
+104 │             PUSHCTR c4
+120 │             CTOS
+128 │             LDU 64
+144 │             LDU 10
+160 │             LDU 4
+176 │             PUSHINT_16 264
+200 │             LDSLICEX
+216 │             PUSHINT_16 264
+240 │             LDSLICEX
+256 │             PUSHINT_16 264
+280 │             LDSLICEX
+296 │             ENDS
+304 │             XCHG_0I s6
+312 │             LDU 32
+328 │             PUSH s6
+336 │             RSHIFT 32
+352 │             XCHG_1I s1 s2
+360 │             EQUAL
+368 │             THROWIFNOT 107
+392 │             LDU 4
+408 │             LDREF
+416 │             PUSH s9
+424 │             PUSHINT_LONG 1128350536
+472 │             EQUAL
+480 │             IFJMPREF { // E3E64EF6D9810FAFB8225C00CCA5D4342B6C11F835CC33B063F1C69696FAA869 offset 0
+0   │                 POP s9
+8   │                 XCHG_0I s8
+16  │                 ENDS
+24  │                 PUSH2 s0 s3
+40  │                 EQUAL
+48  │                 PUSH s4
+56  │                 INC
+64  │                 PUSH s2
+72  │                 EQUAL
+80  │                 OVER
+88  │                 OR
+96  │                 THROWIFNOT 109
+120 │                 XCHG_0I s8
+128 │                 XCTOS
+144 │                 THROWIFNOT 103
+168 │                 PUSH2 s7 s0
+184 │                 SDPFX
+200 │                 THROWIFNOT 103
+224 │                 PLDREFIDX 0
+240 │                 DUP
+248 │                 CLEVELMASK
+264 │                 LESSINT 2
+280 │                 THROWIFNOT 104
+304 │                 XCTOS
+320 │                 THROWIF 102
+344 │                 OVER
+352 │                 RSHIFT 2
+368 │                 PLDREFVAR
+384 │                 XCTOS
+400 │                 THROWIF 102
+424 │                 SWAP
+432 │                 MODPOW2_ 2
+456 │                 PLDREFVAR
+472 │                 NEWC
+480 │                 STSLICECONST x{03}
+504 │                 SWAP
+512 │                 PUSHINT_4 0
+520 │                 CHASHIX
+536 │                 STUR 256
+560 │                 BTOS
+576 │                 PUSH3 s7 s2 s1
+600 │                 CONDSEL
+616 │                 DUP2
+624 │                 SDEQ
+640 │                 PUSHCONT_SHORT { // E3E64EF6D9810FAFB8225C00CCA5D4342B6C11F835CC33B063F1C69696FAA869 offset 644
+648 │                     BLKDROP 9
+    │                 }
+664 │                 IFJMP
+672 │                 PUSHINT_4 0
+680 │                 NEWC
+688 │                 STU 256
+704 │                 STSLICECONST x{00}
+728 │                 BTOS
+744 │                 SDEQ
+760 │                 THROWIFNOT 109
+784 │                 XCHG_0I s7
+792 │                 PUSHCONT_SHORT { // E3E64EF6D9810FAFB8225C00CCA5D4342B6C11F835CC33B063F1C69696FAA869 offset 796
+800 │                     NIP
+    │                 }
+808 │                 PUSHCONT_SHORT { // E3E64EF6D9810FAFB8225C00CCA5D4342B6C11F835CC33B063F1C69696FAA869 offset 812
+816 │                     DROP
+824 │                     XCHG_0I s5
+    │                 }
+832 │                 IFELSE
+840 │                 XCHG_0I s3
+848 │                 NEWC
+856 │                 STU 64
+872 │                 XCHG_1I s1 s2
+880 │                 STU 10
+896 │                 STU 4
+912 │                 PUSH s3
+920 │                 SBITREFS
+936 │                 THROWIF_SHORT 9
+952 │                 PUSHINT_16 264
+976 │                 EQUAL
+984 │                 THROWIFNOT_SHORT 9
+1000│                 XCHG_1I s1 s3
+1008│                 STSLICE
+1016│                 ref { // CBF320C3CE80F95D0E28AF394EB7D5DB65FF5DFB3767088EECDAB1272AC9DAC5 offset 0
+0   │                     PUSH s2
+8   │                     SBITREFS
+24  │                     THROWIF_SHORT 9
+40  │                     PUSHINT_16 264
+64  │                     EQUAL
+72  │                     THROWIFNOT_SHORT 9
+88  │                     XCHG_1I s1 s2
+96  │                     STSLICE
+104 │                     OVER
+112 │                     SBITREFS
+128 │                     THROWIF_SHORT 9
+144 │                     PUSHINT_16 264
+168 │                     EQUAL
+176 │                     THROWIFNOT_SHORT 9
+192 │                     STSLICE
+200 │                     ENDC
+208 │                     POPCTR c4
+    │                 }
+    │             }
+496 │             POP s3
+504 │             POP s3
+512 │             XCHG_0I s7
+520 │             PUSHINT_LONG 1178686019
+568 │             EQUAL
+576 │             THROWIFNOT 110
+600 │             XCHG_0I s2
+608 │             INC
+616 │             PUSH s6
+624 │             LESS
+632 │             THROWIFNOT 109
+656 │             SWAP
+664 │             LDREF
+672 │             SWAP
+680 │             XCTOS
+696 │             THROWIF 102
+720 │             SWAP
+728 │             ENDS
+736 │             PUSH s5
+744 │             XCHG_0I s2
+752 │             XCTOS
+768 │             THROWIFNOT 103
+792 │             PUSH2 s5 s0
+808 │             SDPFX
+824 │             THROWIFNOT 103
+848 │             PLDREFIDX 0
+864 │             DUP
+872 │             CLEVELMASK
+888 │             LESSINT 2
+904 │             THROWIFNOT 104
+928 │             XCTOS
+944 │             THROWIF 102
+968 │             PUSH s6
+976 │             RSHIFT 2
+992 │             ref { // 8FFD29D13B44B473D5813D2D95BCDEEADF33A899A3834E180906EBA6DFA887CF offset 0
+0   │                 PLDREFVAR
+16  │                 XCTOS
+32  │                 THROWIF 102
+56  │                 XCHG_0I s6
+64  │                 MODPOW2_ 2
+88  │                 XCHG_1I s1 s6
+96  │                 PLDREFVAR
+112 │                 NEWC
+120 │                 STSLICECONST x{03}
+144 │                 SWAP
+152 │                 PUSHINT_4 0
+160 │                 CHASHIX
+176 │                 STUR 256
+200 │                 BTOS
+216 │                 PUSHINT_4 0
+224 │                 NEWC
+232 │                 STU 256
+248 │                 STSLICECONST x{00}
+272 │                 BTOS
+288 │                 XCHG_0I s4
+296 │                 NEWC
+304 │                 STU 64
+320 │                 XCHG_1I s1 s3
+328 │                 STU 10
+344 │                 STU 4
+360 │                 OVER
+368 │                 SBITREFS
+384 │                 THROWIF_SHORT 9
+400 │                 PUSHINT_16 264
+424 │                 EQUAL
+432 │                 THROWIFNOT_SHORT 9
+448 │                 STSLICE
+456 │                 OVER
+464 │                 SBITREFS
+480 │                 THROWIF_SHORT 9
+496 │                 PUSHINT_16 264
+520 │                 EQUAL
+528 │                 THROWIFNOT_SHORT 9
+544 │                 STSLICE
+552 │                 OVER
+560 │                 SBITREFS
+576 │                 THROWIF_SHORT 9
+592 │                 PUSHINT_16 264
+616 │                 EQUAL
+624 │                 THROWIFNOT_SHORT 9
+640 │                 STSLICE
+648 │                 BTOS
+664 │                 LDU 64
+680 │                 LDU 10
+696 │                 LDU 4
+712 │                 PUXC s0 s4
+728 │                 LDSLICE 138
+744 │                 OVER
+752 │                 LDU 64
+768 │                 XCPU s1 s7
+784 │                 EQUAL
+792 │                 THROWIFNOT 107
+816 │                 LDU 10
+832 │                 PUXC s1 s6
+848 │                 GEQ
+856 │                 THROWIFNOT 107
+880 │                 DUP
+888 │                 PUSHINT_16 1008
+912 │                 LESS
+920 │                 THROWIFNOT 107
+944 │                 XCHG_0I s5
+952 │                 PLDU 32
+976 │                 NOW
+992 │                 GREATER
+1000│                 ref { // C4B8203FAF3BB6430EB9BA5E100FDEE1B20AB7C8A87BB6604971D53231C10C2D offset 0
+0   │                     THROWIFNOT 107
+24  │                     GLOBALID
+40  │                     NEWC
+48  │                     STI 32
+64  │                     MYADDR
+80  │                     SWAP
+88  │                     STSTDADDR
+104 │                     XCHG_1I s1 s2
+112 │                     STSLICE
+120 │                     HASHBU
+136 │                     PUSH s4
+144 │                     RSHIFT 6
+160 │                     PUXC s0 s4
+176 │                     SUB
+184 │                     UFITS 1
+200 │                     XCHG_0I s2
+208 │                     LDREF
+216 │                     ENDS
+224 │                     PUSHINT_16 264
+248 │                     PUSH s3
+256 │                     MUL
+264 │                     XCHG_1I s1 s4
+272 │                     SDSKIPFIRST
+288 │                     PUSHINT_16 264
+312 │                     LDSLICEX
+328 │                     XCHG_0I s4
+336 │                     XCTOS
+352 │                     THROWIFNOT 103
+376 │                     DUP2
+384 │                     SDPFX
+400 │                     THROWIFNOT 103
+424 │                     PLDREFIDX 0
+440 │                     DUP
+448 │                     CLEVELMASK
+464 │                     LESSINT 2
+480 │                     THROWIFNOT 104
+504 │                     XCTOS
+520 │                     THROWIF 102
+544 │                     PUSH s6
+552 │                     RSHIFT 4
+568 │                     MODPOW2_ 2
+592 │                     PLDREFVAR
+608 │                     XCTOS
+624 │                     THROWIF 102
+648 │                     PUSH s6
+656 │                     RSHIFT 2
+672 │                     MODPOW2_ 2
+696 │                     PLDREFVAR
+712 │                     XCTOS
+728 │                     THROWIF 102
+752 │                     PUSH s6
+760 │                     MODPOW2_ 2
+784 │                     PLDREFVAR
+800 │                     NEWC
+808 │                     SWAP
+816 │                     PUSHINT_4 6
+824 │                     PUSHREFCONT { // F6CDE3C2E48B722A76358FA1B4D3BA251ED84A50E7D0DBA5886DCFBA2934CF32 offset 0
+0   │                         XCTOS
+16  │                         DROP
+24  │                         TUCK
+32  │                         PLDREFIDX 0
+48  │                         CDEPTH
+64  │                         STUR 7
+88  │                         OVER
+96  │                         PLDREFIDX 1
+112 │                         CDEPTH
+128 │                         STUR 7
+152 │                         OVER
+160 │                         PLDREFIDX 2
+176 │                         CDEPTH
+192 │                         STUR 7
+216 │                         SWAP
+224 │                         PLDREFIDX 3
+240 │                         XCTOS
+256 │                         DROP
+264 │                         TUCK
+272 │                         PLDREFIDX 0
+288 │                         CDEPTH
+304 │                         STUR 7
+328 │                         OVER
+336 │                         PLDREFIDX 1
+352 │                         CDEPTH
+368 │                         STUR 7
+392 │                         OVER
+400 │                         PLDREFIDX 2
+416 │                         CDEPTH
+432 │                         STUR 7
+456 │                         SWAP
+464 │                         PLDREFIDX 3
+    │                     }
+832 │                     REPEAT
+840 │                     XCTOS
+856 │                     DROP
+864 │                     TUCK
+872 │                     PLDREFIDX 0
+888 │                     CDEPTH
+904 │                     STUR 7
+928 │                     OVER
+936 │                     PLDREFIDX 1
+952 │                     CDEPTH
+968 │                     STUR 7
+992 │                     SWAP
+1000│                     PLDREFIDX 2
+1016│                     ref { // 26F890D7B3B4D708D1BE5E7817F6B13E570BDBDB07E11F730DCFF5163C7507F5 offset 0
+0   │                         CDEPTH
+16  │                         STUR 7
+40  │                         BTOS
+56  │                         XCHG_0I s2
+64  │                         PUSHPOW2DEC 256
+80  │                         XOR
+88  │                         PUSHINT_LONG 108611184478412865474822396791094859304229985616608591075770291976414640980095
+360 │                         DUP2
+368 │                         AND
+376 │                         PUSH s2
+384 │                         RSHIFT 7
+400 │                         ROT
+408 │                         AND
+416 │                         ADD
+424 │                         PUSHPOW2DEC 14
+440 │                         MOD
+456 │                         ADDINT 112
+472 │                         NEWC
+480 │                         STSLICECONST x{F_}
+504 │                         XCHG_1I s1 s2
+512 │                         STU 256
+528 │                         PUSHPOW2DEC 14
+544 │                         ROT
+552 │                         SUB
+560 │                         STUR 14
+584 │                         BTOS
+600 │                         ROT
+608 │                         SDEQ
+624 │                         THROWIFNOT 108
+648 │                         XCHG_0I s5
+656 │                         INC
+664 │                         NEWC
+672 │                         STU 64
+688 │                         XCHG_0I s4
+696 │                         INC
+704 │                         XCHG2 s0 s4
+720 │                         STU 10
+736 │                         XCHG_1I s1 s2
+744 │                         STU 4
+760 │                         XCHG_0I s2
+768 │                         PUSHCONT_SHORT { // 26F890D7B3B4D708D1BE5E7817F6B13E570BDBDB07E11F730DCFF5163C7507F5 offset 772
+776 │                             POP s3
+784 │                             STSLICE
+792 │                             PUSHINT_4 0
+800 │                             NEWC
+808 │                             STU 256
+824 │                             STSLICECONST x{00}
+848 │                             BTOS
+864 │                             STSLICER
+880 │                             STSLICE
+    │                         }
+888 │                         PUSHCONT_SHORT { // 26F890D7B3B4D708D1BE5E7817F6B13E570BDBDB07E11F730DCFF5163C7507F5 offset 892
+896 │                             DROP
+904 │                             NIP
+912 │                             STSLICE
+    │                         }
+920 │                         IFELSE
+928 │                         ENDC
+936 │                         POPCTR c4
+    │                     }
+    │                 }
+    │             }
+    │         }
+    │         524287 => { // C0DC257EBAB06036B6B22002D87F03247C7122765D47120448EBC17034DE8B4E
+8   │             PUSHCTR c4
+24  │             CTOS
+32  │             LDU 64
+48  │             LDU 10
+64  │             LDU 4
+80  │             PUXC s0 s4
+96  │             LDSLICE 138
+112 │             OVER
+120 │             LDU 64
+136 │             XCPU s1 s7
+152 │             EQUAL
+160 │             THROWIFNOT 107
+184 │             LDU 10
+200 │             PUXC s1 s6
+216 │             GEQ
+224 │             THROWIFNOT 107
+248 │             DUP
+256 │             PUSHINT_16 1008
+280 │             LESS
+288 │             THROWIFNOT 107
+312 │             XCHG_0I s5
+320 │             PLDU 32
+344 │             NOW
+360 │             GREATER
+368 │             THROWIFNOT 107
+392 │             GLOBALID
+408 │             NEWC
+416 │             STI 32
+432 │             MYADDR
+448 │             SWAP
+456 │             STSTDADDR
+472 │             XCHG_1I s1 s2
+480 │             STSLICE
+488 │             HASHBU
+504 │             PUSH s4
+512 │             RSHIFT 6
+528 │             PUXC s0 s4
+544 │             SUB
+552 │             UFITS 1
+568 │             XCHG_0I s2
+576 │             LDREF
+584 │             ENDS
+592 │             PUSHINT_16 264
+616 │             PUSH s3
+624 │             MUL
+632 │             XCHG_1I s1 s4
+640 │             SDSKIPFIRST
+656 │             PUSHINT_16 264
+680 │             LDSLICEX
+696 │             XCHG_0I s4
+704 │             XCTOS
+720 │             THROWIFNOT 103
+744 │             DUP2
+752 │             SDPFX
+768 │             THROWIFNOT 103
+792 │             PLDREFIDX 0
+808 │             DUP
+816 │             CLEVELMASK
+832 │             LESSINT 2
+848 │             THROWIFNOT 104
+872 │             XCTOS
+888 │             THROWIF 102
+912 │             PUSH s6
+920 │             RSHIFT 4
+936 │             MODPOW2_ 2
+960 │             PLDREFVAR
+976 │             XCTOS
+992 │             ref { // 282E902B86011D44043DC748744696BA0532765B1BA0CECE960964F5D6338B63 offset 0
+0   │                 THROWIF 102
+24  │                 PUSH s6
+32  │                 RSHIFT 2
+48  │                 MODPOW2_ 2
+72  │                 PLDREFVAR
+88  │                 XCTOS
+104 │                 THROWIF 102
+128 │                 PUSH s6
+136 │                 MODPOW2_ 2
+160 │                 PLDREFVAR
+176 │                 NEWC
+184 │                 SWAP
+192 │                 PUSHINT_4 6
+200 │                 PUSHCONT { // 282E902B86011D44043DC748744696BA0532765B1BA0CECE960964F5D6338B63 offset 207
+216 │                     XCTOS
+232 │                     DROP
+240 │                     TUCK
+248 │                     PLDREFIDX 0
+264 │                     CDEPTH
+280 │                     STUR 7
+304 │                     OVER
+312 │                     PLDREFIDX 1
+328 │                     CDEPTH
+344 │                     STUR 7
+368 │                     OVER
+376 │                     PLDREFIDX 2
+392 │                     CDEPTH
+408 │                     STUR 7
+432 │                     SWAP
+440 │                     PLDREFIDX 3
+456 │                     XCTOS
+472 │                     DROP
+480 │                     TUCK
+488 │                     PLDREFIDX 0
+504 │                     CDEPTH
+520 │                     STUR 7
+544 │                     OVER
+552 │                     PLDREFIDX 1
+568 │                     CDEPTH
+584 │                     STUR 7
+608 │                     OVER
+616 │                     PLDREFIDX 2
+632 │                     CDEPTH
+648 │                     STUR 7
+672 │                     SWAP
+680 │                     PLDREFIDX 3
+    │                 }
+696 │                 REPEAT
+704 │                 XCTOS
+720 │                 DROP
+728 │                 TUCK
+736 │                 PLDREFIDX 0
+752 │                 CDEPTH
+768 │                 STUR 7
+792 │                 OVER
+800 │                 PLDREFIDX 1
+816 │                 CDEPTH
+832 │                 STUR 7
+856 │                 SWAP
+864 │                 PLDREFIDX 2
+880 │                 CDEPTH
+896 │                 STUR 7
+920 │                 BTOS
+936 │                 XCHG_0I s2
+944 │                 PUSHPOW2DEC 256
+960 │                 XOR
+968 │                 ref { // 42BB9F6708FB115AF93311195B60C3F2EE19881D8DB090501FE9E7602B6745A2 offset 0
+0   │                     PUSHINT_LONG 108611184478412865474822396791094859304229985616608591075770291976414640980095
+272 │                     DUP2
+280 │                     AND
+288 │                     PUSH s2
+296 │                     RSHIFT 7
+312 │                     ROT
+320 │                     AND
+328 │                     ADD
+336 │                     PUSHPOW2DEC 14
+352 │                     MOD
+368 │                     ADDINT 112
+384 │                     NEWC
+392 │                     STSLICECONST x{F_}
+416 │                     XCHG_1I s1 s2
+424 │                     STU 256
+440 │                     PUSHPOW2DEC 14
+456 │                     ROT
+464 │                     SUB
+472 │                     STUR 14
+496 │                     BTOS
+512 │                     ROT
+520 │                     SDEQ
+536 │                     THROWIFNOT 108
+560 │                     ACCEPT
+576 │                     XCHG_0I s5
+584 │                     INC
+592 │                     NEWC
+600 │                     STU 64
+616 │                     XCHG_0I s4
+624 │                     INC
+632 │                     XCHG2 s0 s4
+648 │                     STU 10
+664 │                     XCHG_1I s1 s2
+672 │                     STU 4
+688 │                     XCHG_0I s2
+696 │                     PUSHCONT_SHORT { // 42BB9F6708FB115AF93311195B60C3F2EE19881D8DB090501FE9E7602B6745A2 offset 700
+704 │                         POP s3
+712 │                         STSLICE
+720 │                         PUSHINT_4 0
+728 │                         NEWC
+736 │                         STU 256
+752 │                         STSLICECONST x{00}
+776 │                         BTOS
+792 │                         STSLICER
+808 │                         STSLICE
+    │                     }
+816 │                     PUSHCONT_SHORT { // 42BB9F6708FB115AF93311195B60C3F2EE19881D8DB090501FE9E7602B6745A2 offset 820
+824 │                         DROP
+832 │                         NIP
+840 │                         STSLICE
+    │                     }
+848 │                     IFELSE
+856 │                     ENDC
+864 │                     POPCTR c4
+    │                 }
+    │             }
+    │         }
+    │     ]
+40  │     DICTIGETJMPZ
+56  │     THROWARG 11
+    │ }
+56  │ DROP
+64  │ PUSHCTR c4
+80  │ CTOS
+88  │ LDU 64
+104 │ LDU 10
+120 │ LDU 4
+136 │ PUXC s0 s4
+152 │ LDSLICE 138
+168 │ OVER
+176 │ LDU 64
+192 │ XCPU s1 s7
+208 │ EQUAL
+216 │ THROWIFNOT 107
+240 │ LDU 10
+256 │ PUXC s1 s6
+272 │ GEQ
+280 │ THROWIFNOT 107
+304 │ DUP
+312 │ PUSHINT_16 1008
+336 │ LESS
+344 │ THROWIFNOT 107
+368 │ XCHG_0I s5
+376 │ PLDU 32
+400 │ NOW
+416 │ GREATER
+424 │ THROWIFNOT 107
+448 │ GLOBALID
+464 │ NEWC
+472 │ STI 32
+488 │ MYADDR
+504 │ SWAP
+512 │ STSTDADDR
+528 │ XCHG_1I s1 s2
+536 │ STSLICE
+544 │ HASHBU
+560 │ PUSH s4
+568 │ RSHIFT 6
+584 │ PUXC s0 s4
+600 │ SUB
+608 │ UFITS 1
+624 │ XCHG_0I s2
+632 │ LDREF
+640 │ ENDS
+648 │ PUSHINT_16 264
+672 │ PUSH s3
+680 │ MUL
+688 │ XCHG_1I s1 s4
+696 │ SDSKIPFIRST
+712 │ PUSHINT_16 264
+736 │ LDSLICEX
+752 │ XCHG_0I s4
+760 │ XCTOS
+776 │ THROWIFNOT 103
+800 │ DUP2
+808 │ SDPFX
+824 │ THROWIFNOT 103
+848 │ PLDREFIDX 0
+864 │ DUP
+872 │ CLEVELMASK
+888 │ LESSINT 2
+904 │ THROWIFNOT 104
+928 │ XCTOS
+944 │ THROWIF 102
+968 │ PUSH s6
+976 │ RSHIFT 4
+992 │ MODPOW2_ 2
+1016│ ref { // 6BA97653725CF27B7795DC339DB487402564DCC98AFFAB83EC3FAEA4041B1CE8 offset 0
+0   │     PLDREFVAR
+16  │     XCTOS
+32  │     THROWIF 102
+56  │     PUSH s6
+64  │     RSHIFT 2
+80  │     MODPOW2_ 2
+104 │     PLDREFVAR
+120 │     XCTOS
+136 │     THROWIF 102
+160 │     PUSH s6
+168 │     MODPOW2_ 2
+192 │     PLDREFVAR
+208 │     NEWC
+216 │     SWAP
+224 │     PUSHINT_4 6
+232 │     PUSHCONT { // 6BA97653725CF27B7795DC339DB487402564DCC98AFFAB83EC3FAEA4041B1CE8 offset 239
+248 │         XCTOS
+264 │         DROP
+272 │         TUCK
+280 │         PLDREFIDX 0
+296 │         CDEPTH
+312 │         STUR 7
+336 │         OVER
+344 │         PLDREFIDX 1
+360 │         CDEPTH
+376 │         STUR 7
+400 │         OVER
+408 │         PLDREFIDX 2
+424 │         CDEPTH
+440 │         STUR 7
+464 │         SWAP
+472 │         PLDREFIDX 3
+488 │         XCTOS
+504 │         DROP
+512 │         TUCK
+520 │         PLDREFIDX 0
+536 │         CDEPTH
+552 │         STUR 7
+576 │         OVER
+584 │         PLDREFIDX 1
+600 │         CDEPTH
+616 │         STUR 7
+640 │         OVER
+648 │         PLDREFIDX 2
+664 │         CDEPTH
+680 │         STUR 7
+704 │         SWAP
+712 │         PLDREFIDX 3
+    │     }
+728 │     REPEAT
+736 │     XCTOS
+752 │     DROP
+760 │     TUCK
+768 │     PLDREFIDX 0
+784 │     CDEPTH
+800 │     STUR 7
+824 │     OVER
+832 │     PLDREFIDX 1
+848 │     CDEPTH
+864 │     STUR 7
+888 │     SWAP
+896 │     PLDREFIDX 2
+912 │     CDEPTH
+928 │     STUR 7
+952 │     BTOS
+968 │     XCHG_0I s2
+976 │     PUSHPOW2DEC 256
+992 │     XOR
+1000│     ref { // 42BB9F6708FB115AF93311195B60C3F2EE19881D8DB090501FE9E7602B6745A2 offset 0
+0   │         PUSHINT_LONG 108611184478412865474822396791094859304229985616608591075770291976414640980095
+272 │         DUP2
+280 │         AND
+288 │         PUSH s2
+296 │         RSHIFT 7
+312 │         ROT
+320 │         AND
+328 │         ADD
+336 │         PUSHPOW2DEC 14
+352 │         MOD
+368 │         ADDINT 112
+384 │         NEWC
+392 │         STSLICECONST x{F_}
+416 │         XCHG_1I s1 s2
+424 │         STU 256
+440 │         PUSHPOW2DEC 14
+456 │         ROT
+464 │         SUB
+472 │         STUR 14
+496 │         BTOS
+512 │         ROT
+520 │         SDEQ
+536 │         THROWIFNOT 108
+560 │         ACCEPT
+576 │         XCHG_0I s5
+584 │         INC
+592 │         NEWC
+600 │         STU 64
+616 │         XCHG_0I s4
+624 │         INC
+632 │         XCHG2 s0 s4
+648 │         STU 10
+664 │         XCHG_1I s1 s2
+672 │         STU 4
+688 │         XCHG_0I s2
+696 │         PUSHCONT_SHORT { // 42BB9F6708FB115AF93311195B60C3F2EE19881D8DB090501FE9E7602B6745A2 offset 700
+704 │             POP s3
+712 │             STSLICE
+720 │             PUSHINT_4 0
+728 │             NEWC
+736 │             STU 256
+752 │             STSLICECONST x{00}
+776 │             BTOS
+792 │             STSLICER
+808 │             STSLICE
+    │         }
+816 │         PUSHCONT_SHORT { // 42BB9F6708FB115AF93311195B60C3F2EE19881D8DB090501FE9E7602B6745A2 offset 820
+824 │             DROP
+832 │             NIP
+840 │             STSLICE
+    │         }
+848 │         IFELSE
+856 │         ENDC
+864 │         POPCTR c4
+    │     }
+    │ }

@@ -1,0 +1,10 @@
+{
+  "tried": 256,
+  "selectedNonce": 210,
+  "firstCellBound": 2861,
+  "firstActualCells": 2860,
+  "firstActualBytes": 13273,
+  "selectedCellBound": 1972,
+  "actualCells": 1971,
+  "actualBytes": 9717
+}

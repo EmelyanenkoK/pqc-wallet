@@ -1,0 +1,448 @@
+{
+  "radix": 128,
+  "keys": 64,
+  "policy": "receipt-commit",
+  "linked": false,
+  "codeHash": "7486040a2963c0346d19149d1ea02779d41386fc33c156b21b62fc83896c8cca",
+  "rows": [
+    {
+      "name": "hit",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "19163669"
+    },
+    {
+      "name": "hit-10000",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "19163669"
+    },
+    {
+      "name": "hit-9947",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "19163669"
+    },
+    {
+      "name": "hit-9946",
+      "exit": -14,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "cross",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 12025,
+      "fee": "20868602"
+    },
+    {
+      "name": "cross-10000",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 12025,
+      "fee": "20868602"
+    },
+    {
+      "name": "cross-9947",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 12025,
+      "fee": "20868602"
+    },
+    {
+      "name": "cross-9946",
+      "exit": -14,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "expired-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11272,
+      "fee": "19125069"
+    },
+    {
+      "name": "expired-hit-already-spent",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "expired-hit-following",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "16623669"
+    },
+    {
+      "name": "expired-cross",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11446,
+      "fee": "16596669"
+    },
+    {
+      "name": "expired-cross-already-spent",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "expired-cross-following",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "19163669"
+    },
+    {
+      "name": "old-seq-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11272,
+      "fee": "19125069"
+    },
+    {
+      "name": "old-seq-hit-already-spent",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "old-seq-hit-following",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "18317002"
+    },
+    {
+      "name": "old-seq-cross",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11446,
+      "fee": "20830002"
+    },
+    {
+      "name": "old-seq-cross-already-spent",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "old-seq-cross-following",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "20010336"
+    },
+    {
+      "name": "future-seq-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11272,
+      "fee": "19125069"
+    },
+    {
+      "name": "future-seq-hit-already-spent",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "future-seq-hit-following",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "16623669"
+    },
+    {
+      "name": "future-seq-cross",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11446,
+      "fee": "19983336"
+    },
+    {
+      "name": "future-seq-cross-already-spent",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "future-seq-cross-following",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "19163669"
+    },
+    {
+      "name": "wrong-epoch-hit",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11272,
+      "fee": "18278402"
+    },
+    {
+      "name": "wrong-epoch-hit-already-spent",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "wrong-epoch-hit-following",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "16623669"
+    },
+    {
+      "name": "wrong-epoch-cross",
+      "exit": 111,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11446,
+      "fee": "19983336"
+    },
+    {
+      "name": "wrong-epoch-cross-already-spent",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "wrong-epoch-cross-following",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "19163669"
+    },
+    {
+      "name": "checksum",
+      "exit": 108,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "other-network",
+      "exit": 108,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "wrong-wallet",
+      "exit": 108,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "expired-bad-signature",
+      "exit": 108,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "wrong-proof-root",
+      "exit": 103,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "trailing-data",
+      "exit": 9,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "hidden-key",
+      "exit": 9,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "one-second-left",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "16623669"
+    },
+    {
+      "name": "empty-slot",
+      "exit": 103,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "fill-0",
+      "exit": 0,
+      "accepted": false,
+      "changed": true,
+      "threshold": null,
+      "gas": 4249,
+      "fee": "283268"
+    },
+    {
+      "name": "fill-1",
+      "exit": 0,
+      "accepted": false,
+      "changed": true,
+      "threshold": null,
+      "gas": 4267,
+      "fee": "284468"
+    },
+    {
+      "name": "use-after-fill",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 11851,
+      "fee": "19163669"
+    },
+    {
+      "name": "already-used-after-fill",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "refill-used",
+      "exit": 0,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "gas": 2688,
+      "fee": "179201"
+    },
+    {
+      "name": "use-prefilled-next",
+      "exit": 0,
+      "accepted": true,
+      "changed": true,
+      "threshold": 9947,
+      "gas": 12025,
+      "fee": "20021936"
+    },
+    {
+      "name": "reserved",
+      "exit": 107,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "fee": null
+    },
+    {
+      "name": "internal-bad-signature",
+      "exit": 108,
+      "accepted": false,
+      "changed": false,
+      "threshold": null,
+      "gas": 13209,
+      "fee": "880601"
+    },
+    {
+      "name": "internal-expired",
+      "exit": 111,
+      "accepted": false,
+      "changed": true,
+      "threshold": null,
+      "gas": 14484,
+      "fee": "965601"
+    },
+    {
+      "name": "internal-good",
+      "exit": 0,
+      "accepted": false,
+      "changed": true,
+      "threshold": null,
+      "gas": 15063,
+      "fee": "1004201"
+    }
+  ]
+}

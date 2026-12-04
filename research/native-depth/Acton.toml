@@ -1,0 +1,9 @@
+[package]
+name = "native-depth-research"
+description = "Gas measurements for native cell depth verification"
+version = "0.1.0"
+license = "MIT"
+[toolchain]
+acton = "1.2.1"
+[contracts.Cached128]
+src = "contracts/Cached128.tolk"

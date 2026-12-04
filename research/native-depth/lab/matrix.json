@@ -1,0 +1,767 @@
+[
+  {
+    "w": 64,
+    "cache": 1,
+    "name": "w64-final",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "arity",
+      "final-dispatch"
+    ],
+    "ok": true,
+    "threshold": 10178,
+    "cross": 10178
+  },
+  {
+    "w": 64,
+    "cache": 4,
+    "name": "w64-final",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "arity",
+      "final-dispatch"
+    ],
+    "ok": true,
+    "threshold": 10442,
+    "cross": 10442
+  },
+  {
+    "w": 64,
+    "cache": 16,
+    "name": "w64-final",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "arity",
+      "final-dispatch"
+    ],
+    "ok": true,
+    "threshold": 10724,
+    "cross": 10724
+  },
+  {
+    "w": 64,
+    "cache": 64,
+    "name": "w64-final",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "arity",
+      "final-dispatch"
+    ],
+    "ok": true,
+    "threshold": 10988,
+    "cross": 10988
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "arity",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 9753,
+    "cross": 9753
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "arity-alone",
+    "flags": [
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 9983,
+    "cross": 9983
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "baseline",
+    "flags": [],
+    "ok": true,
+    "threshold": 10191,
+    "cross": 10191
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "dispatch-arity",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "dispatch",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 9403,
+    "cross": 9403
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "dispatch-checked",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "dispatch"
+    ],
+    "ok": true,
+    "threshold": 9611,
+    "cross": 9611
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "fixed",
+    "flags": [
+      "fixed"
+    ],
+    "ok": true,
+    "threshold": 9935,
+    "cross": 9935
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "flagidx",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2",
+      "flagidx"
+    ],
+    "ok": true,
+    "threshold": 9987,
+    "cross": 9987
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "grind",
+    "flags": [
+      "prefix",
+      "fixed",
+      "sum"
+    ],
+    "ok": true,
+    "threshold": 9352,
+    "cross": 9352
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "lanes",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes"
+    ],
+    "ok": true,
+    "threshold": 9817,
+    "cross": 9817
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "lanes-arity",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 9609,
+    "cross": 9609
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "lanes-flag",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "flagidx"
+    ],
+    "ok": true,
+    "threshold": 9843,
+    "cross": 9843
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "ld",
+    "flags": [
+      "ld"
+    ],
+    "ok": true,
+    "threshold": 10335,
+    "cross": 10335
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "pad",
+    "flags": [
+      "pad"
+    ],
+    "ok": true,
+    "threshold": 10207,
+    "cross": 10207
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "prefix",
+    "flags": [
+      "prefix"
+    ],
+    "ok": true,
+    "threshold": 10105,
+    "cross": 10105
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "sdcheck",
+    "flags": [
+      "sdcheck"
+    ],
+    "ok": true,
+    "threshold": 10085,
+    "cross": 10085
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "short",
+    "flags": [
+      "short"
+    ],
+    "ok": true,
+    "threshold": 10087,
+    "cross": 10087
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "small",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "short",
+      "unroll",
+      "b2"
+    ],
+    "ok": true,
+    "threshold": 9857,
+    "cross": 9857
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "split",
+    "flags": [
+      "split"
+    ],
+    "ok": true,
+    "threshold": 10215,
+    "cross": 10215
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "stable",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2"
+    ],
+    "ok": true,
+    "threshold": 9961,
+    "cross": 9961
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "stable2",
+    "flags": [
+      "prefix",
+      "sdcheck"
+    ],
+    "ok": true,
+    "threshold": 9999,
+    "cross": 9999
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "unroll12",
+    "flags": [
+      "unroll",
+      "b12"
+    ],
+    "ok": true,
+    "threshold": 10391,
+    "cross": 10391
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "unroll2",
+    "flags": [
+      "unroll",
+      "b2"
+    ],
+    "ok": true,
+    "threshold": 10153,
+    "cross": 10153
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "unroll4",
+    "flags": [
+      "unroll",
+      "b4"
+    ],
+    "ok": true,
+    "threshold": 10410,
+    "cross": 10410
+  },
+  {
+    "w": 128,
+    "cache": 4,
+    "name": "w128-final",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "arity",
+      "final-dispatch"
+    ],
+    "ok": true,
+    "threshold": 9437,
+    "cross": 9437
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "arity",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 10035,
+    "cross": 10035
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "dispatch-arity",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "dispatch",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 9685,
+    "cross": 9685
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "dispatch-checked",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "dispatch"
+    ],
+    "ok": true,
+    "threshold": 9893,
+    "cross": 9893
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "flagidx",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2",
+      "flagidx"
+    ],
+    "ok": true,
+    "threshold": 10269,
+    "cross": 10269
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "grind",
+    "flags": [
+      "prefix",
+      "fixed",
+      "sum"
+    ],
+    "ok": true,
+    "threshold": 9634,
+    "cross": 9634
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "lanes",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes"
+    ],
+    "ok": true,
+    "threshold": 10099,
+    "cross": 10099
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "lanes-arity",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 9891,
+    "cross": 9891
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "lanes-flag",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "flagidx"
+    ],
+    "ok": true,
+    "threshold": 10125,
+    "cross": 10125
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "small",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "short",
+      "unroll",
+      "b2"
+    ],
+    "ok": true,
+    "threshold": 10139,
+    "cross": 10139
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "stable",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2"
+    ],
+    "ok": true,
+    "threshold": 10243,
+    "cross": 10243
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "stable2",
+    "flags": [
+      "prefix",
+      "sdcheck"
+    ],
+    "ok": true,
+    "threshold": 10281,
+    "cross": 10281
+  },
+  {
+    "w": 128,
+    "cache": 16,
+    "name": "w128-final",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "arity",
+      "final-dispatch"
+    ],
+    "ok": true,
+    "threshold": 9719,
+    "cross": 9719
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "arity",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 10299,
+    "cross": 10299
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "dispatch-arity",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "dispatch",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 9949,
+    "cross": 9949
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "dispatch-checked",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "dispatch"
+    ],
+    "ok": true,
+    "threshold": 10157,
+    "cross": 10157
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "flagidx",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2",
+      "flagidx"
+    ],
+    "ok": true,
+    "threshold": 10533,
+    "cross": 10533
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "grind",
+    "flags": [
+      "prefix",
+      "fixed",
+      "sum"
+    ],
+    "ok": true,
+    "threshold": 9898,
+    "cross": 9898
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "grind-arity",
+    "flags": [
+      "prefix",
+      "fixed",
+      "sum",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 9706,
+    "cross": 9706
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "lanes",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes"
+    ],
+    "ok": true,
+    "threshold": 10363,
+    "cross": 10363
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "lanes-arity",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 10155,
+    "cross": 10155
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "lanes-flag",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "flagidx"
+    ],
+    "ok": true,
+    "threshold": 10389,
+    "cross": 10389
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "small",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "short",
+      "unroll",
+      "b2"
+    ],
+    "ok": true,
+    "threshold": 10403,
+    "cross": 10403
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "stable",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2"
+    ],
+    "ok": true,
+    "threshold": 10507,
+    "cross": 10507
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "stable2",
+    "flags": [
+      "prefix",
+      "sdcheck"
+    ],
+    "ok": true,
+    "threshold": 10545,
+    "cross": 10545
+  },
+  {
+    "w": 128,
+    "cache": 64,
+    "name": "w128-final",
+    "flags": [
+      "prefix",
+      "unroll",
+      "b2",
+      "lanes",
+      "arity",
+      "final-dispatch"
+    ],
+    "ok": true,
+    "threshold": 9983,
+    "cross": 9983
+  },
+  {
+    "w": 256,
+    "cache": 64,
+    "name": "arity",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2",
+      "arity"
+    ],
+    "ok": true,
+    "threshold": 9390,
+    "cross": 9390
+  },
+  {
+    "w": 256,
+    "cache": 64,
+    "name": "stable",
+    "flags": [
+      "prefix",
+      "sdcheck",
+      "unroll",
+      "b2"
+    ],
+    "ok": true,
+    "threshold": 9566,
+    "cross": 9566
+  }
+]

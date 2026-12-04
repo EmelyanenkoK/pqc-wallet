@@ -1,0 +1,368 @@
+[
+  {
+    "profile": "Native256",
+    "index": 0,
+    "sample": 0,
+    "creditThreshold": 9968,
+    "fullGas": 10781,
+    "vmOnly": false,
+    "basechain": {
+      "ok": true,
+      "gas": 10781,
+      "computeNano": "718734",
+      "totalNano": "31104602"
+    },
+    "bytes": 19480,
+    "cells": 4404,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 9,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Native256",
+    "index": 721,
+    "sample": 1,
+    "creditThreshold": 9968,
+    "fullGas": 10781,
+    "vmOnly": false,
+    "basechain": {
+      "ok": true,
+      "gas": 10781,
+      "computeNano": "718734",
+      "totalNano": "36204602"
+    },
+    "bytes": 22540,
+    "cells": 5169,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 9,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Native256",
+    "index": 1007,
+    "sample": 2,
+    "creditThreshold": 9968,
+    "fullGas": 10781,
+    "vmOnly": false,
+    "basechain": {
+      "ok": true,
+      "gas": 10781,
+      "computeNano": "718734",
+      "totalNano": "26004602"
+    },
+    "bytes": 16420,
+    "cells": 3639,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 9,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Strict256",
+    "index": 0,
+    "sample": 0,
+    "creditThreshold": 10472,
+    "fullGas": 11285,
+    "vmOnly": false,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 20500,
+    "cells": 4659,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Strict256",
+    "index": 721,
+    "sample": 1,
+    "creditThreshold": 10472,
+    "fullGas": 11285,
+    "vmOnly": false,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 20500,
+    "cells": 4659,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Strict256",
+    "index": 1007,
+    "sample": 2,
+    "creditThreshold": 10472,
+    "fullGas": 11285,
+    "vmOnly": false,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 19480,
+    "cells": 4404,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Native128",
+    "index": 0,
+    "sample": 0,
+    "creditThreshold": 11441,
+    "fullGas": 12254,
+    "vmOnly": false,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 13012,
+    "cells": 2742,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Native128",
+    "index": 721,
+    "sample": 1,
+    "creditThreshold": 11441,
+    "fullGas": 12254,
+    "vmOnly": false,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 12504,
+    "cells": 2615,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Native128",
+    "index": 1007,
+    "sample": 2,
+    "creditThreshold": 11441,
+    "fullGas": 12254,
+    "vmOnly": false,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 13520,
+    "cells": 2869,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Native64",
+    "index": 0,
+    "sample": 0,
+    "creditThreshold": 12555,
+    "fullGas": 13368,
+    "vmOnly": false,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 7884,
+    "cells": 1406,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Native64",
+    "index": 721,
+    "sample": 1,
+    "creditThreshold": 12555,
+    "fullGas": 13368,
+    "vmOnly": false,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 7884,
+    "cells": 1406,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Native64",
+    "index": 1007,
+    "sample": 2,
+    "creditThreshold": 12555,
+    "fullGas": 13368,
+    "vmOnly": false,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 8892,
+    "cells": 1658,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Wots16",
+    "index": 0,
+    "sample": 0,
+    "creditThreshold": 552303,
+    "fullGas": 553116,
+    "vmOnly": true,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 5098,
+    "cells": 68,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Wots16",
+    "index": 721,
+    "sample": 1,
+    "creditThreshold": 524538,
+    "fullGas": 525351,
+    "vmOnly": true,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 5132,
+    "cells": 69,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  },
+  {
+    "profile": "Wots16",
+    "index": 1007,
+    "sample": 2,
+    "creditThreshold": 566298,
+    "fullGas": 567111,
+    "vmOnly": true,
+    "basechain": {
+      "ok": false,
+      "exit": -14
+    },
+    "bytes": 5132,
+    "cells": 69,
+    "rejected": {
+      "altered": 108,
+      "expired": 107,
+      "checksum": 108,
+      "plain": "invalid-boc-level",
+      "wrongRoot": 103,
+      "hidden": 102,
+      "foreign": 108,
+      "replay": 107
+    }
+  }
+]

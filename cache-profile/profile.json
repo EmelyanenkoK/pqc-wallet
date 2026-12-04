@@ -1,0 +1,4378 @@
+{
+  "acton": "acton 1.2.1 (1359491 2026-10-05)",
+  "node": "v24.22.3",
+  "masterchainBlock": 109640925,
+  "configSha256": "1e54a1d7acaa8eb0dae72836c116b637d13c31efd935322268a9d1a171535fd9",
+  "codeHash": "cf2ee7ede17b690bf512ea552a8400e72c015757eb1b127cb84167b4e95fa84e",
+  "address": "0:c7f51e467982699632f1390083f405847ae103e339c2cdd1d117ecb1f1b7f949",
+  "profiles": {
+    "bootstrap": {
+      "instructionsWithGasReading": 129,
+      "stages": {},
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "INMSG_BOUNCED": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 6,
+          "gas": 172
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SEMPTY": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHCONT": {
+          "count": 4,
+          "gas": 72
+        },
+        "IFJMP": {
+          "count": 2,
+          "gas": 36
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "PUSHINT": {
+          "count": 10,
+          "gas": 297
+        },
+        "LDSLICEX": {
+          "count": 4,
+          "gas": 104
+        },
+        "ENDS": {
+          "count": 2,
+          "gas": 36
+        },
+        "XCHG": {
+          "count": 9,
+          "gas": 162
+        },
+        "RSHIFT": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 7,
+          "gas": 126
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 282
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "IFJMPREF": {
+          "count": 1,
+          "gas": 126
+        },
+        "POP": {
+          "count": 2,
+          "gas": 44
+        },
+        "PUSH2": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 1,
+          "gas": 18
+        },
+        "OVER": {
+          "count": 3,
+          "gas": 54
+        },
+        "OR": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCTOS": {
+          "count": 3,
+          "gas": 378
+        },
+        "XCPU": {
+          "count": 1,
+          "gas": 26
+        },
+        "SDEQ": {
+          "count": 3,
+          "gas": 78
+        },
+        "PLDREFIDX": {
+          "count": 1,
+          "gas": 26
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFVAR": {
+          "count": 2,
+          "gas": 52
+        },
+        "SWAP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SHR/MOD": {
+          "count": 1,
+          "gas": 34
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STSLICECONST": {
+          "count": 2,
+          "gas": 48
+        },
+        "CHASHIX": {
+          "count": 1,
+          "gas": 26
+        },
+        "STUR": {
+          "count": 1,
+          "gas": 34
+        },
+        "BTOS": {
+          "count": 2,
+          "gas": 52
+        },
+        "PUSH3": {
+          "count": 1,
+          "gas": 34
+        },
+        "CONDSEL": {
+          "count": 1,
+          "gas": 26
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "STU": {
+          "count": 4,
+          "gas": 104
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "NIP": {
+          "count": 1,
+          "gas": 18
+        },
+        "implicit RET": {
+          "count": 2,
+          "gas": 10
+        },
+        "SBITREFS": {
+          "count": 3,
+          "gas": 78
+        },
+        "implicit JMPREF": {
+          "count": 1,
+          "gas": 110
+        },
+        "STSLICE": {
+          "count": 3,
+          "gas": 54
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        }
+      }
+    },
+    "deploy-and-fill": {
+      "instructionsWithGasReading": 129,
+      "stages": {},
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "INMSG_BOUNCED": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 6,
+          "gas": 172
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SEMPTY": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHCONT": {
+          "count": 4,
+          "gas": 72
+        },
+        "IFJMP": {
+          "count": 2,
+          "gas": 36
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "PUSHINT": {
+          "count": 10,
+          "gas": 297
+        },
+        "LDSLICEX": {
+          "count": 4,
+          "gas": 104
+        },
+        "ENDS": {
+          "count": 2,
+          "gas": 36
+        },
+        "XCHG": {
+          "count": 9,
+          "gas": 162
+        },
+        "RSHIFT": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 7,
+          "gas": 126
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 282
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "IFJMPREF": {
+          "count": 1,
+          "gas": 126
+        },
+        "POP": {
+          "count": 2,
+          "gas": 44
+        },
+        "PUSH2": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 1,
+          "gas": 18
+        },
+        "OVER": {
+          "count": 3,
+          "gas": 54
+        },
+        "OR": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCTOS": {
+          "count": 3,
+          "gas": 378
+        },
+        "XCPU": {
+          "count": 1,
+          "gas": 26
+        },
+        "SDEQ": {
+          "count": 3,
+          "gas": 78
+        },
+        "PLDREFIDX": {
+          "count": 1,
+          "gas": 26
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFVAR": {
+          "count": 2,
+          "gas": 52
+        },
+        "SWAP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SHR/MOD": {
+          "count": 1,
+          "gas": 34
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STSLICECONST": {
+          "count": 2,
+          "gas": 48
+        },
+        "CHASHIX": {
+          "count": 1,
+          "gas": 26
+        },
+        "STUR": {
+          "count": 1,
+          "gas": 34
+        },
+        "BTOS": {
+          "count": 2,
+          "gas": 52
+        },
+        "PUSH3": {
+          "count": 1,
+          "gas": 34
+        },
+        "CONDSEL": {
+          "count": 1,
+          "gas": 26
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "STU": {
+          "count": 4,
+          "gas": 104
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "NIP": {
+          "count": 1,
+          "gas": 18
+        },
+        "implicit RET": {
+          "count": 2,
+          "gas": 10
+        },
+        "SBITREFS": {
+          "count": 3,
+          "gas": 78
+        },
+        "implicit JMPREF": {
+          "count": 1,
+          "gas": 110
+        },
+        "STSLICE": {
+          "count": 3,
+          "gas": 54
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        }
+      }
+    },
+    "first-after-deploy": {
+      "instructionsWithGasReading": 329,
+      "stages": {
+        "dispatchStateRequestDigest": 1222,
+        "cacheAndMembership": 1672,
+        "collect34Depths": 6109,
+        "compareDigestAndChecksum": 669,
+        "accept": 26,
+        "afterAccept": 892
+      },
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "OVER": {
+          "count": 23,
+          "gas": 414
+        },
+        "XCPU": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 3,
+          "gas": 54
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 306
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "PUSHINT": {
+          "count": 6,
+          "gas": 185
+        },
+        "LESS": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCHG": {
+          "count": 13,
+          "gas": 234
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "SWAP": {
+          "count": 13,
+          "gas": 234
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSLICE": {
+          "count": 2,
+          "gas": 36
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "RSHIFT": {
+          "count": 4,
+          "gas": 104
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDS": {
+          "count": 1,
+          "gas": 18
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDSLICEX": {
+          "count": 2,
+          "gas": 52
+        },
+        "XCTOS": {
+          "count": 16,
+          "gas": 2016
+        },
+        "SDEQ": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFIDX": {
+          "count": 46,
+          "gas": 1196
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 15,
+          "gas": 510
+        },
+        "implicit JMPREF": {
+          "count": 2,
+          "gas": 220
+        },
+        "SHR/MOD": {
+          "count": 3,
+          "gas": 102
+        },
+        "PLDREFVAR": {
+          "count": 3,
+          "gas": 78
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 62
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "STUR": {
+          "count": 34,
+          "gas": 1156
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "BTOS": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "ACCEPT": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 2,
+          "gas": 36
+        },
+        "STU": {
+          "count": 3,
+          "gas": 78
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "DROP": {
+          "count": 1,
+          "gas": 18
+        },
+        "NIP": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        },
+        "POP": {
+          "count": 1,
+          "gas": 26
+        }
+      }
+    },
+    "hit-skip": {
+      "instructionsWithGasReading": 329,
+      "stages": {
+        "dispatchStateRequestDigest": 1222,
+        "cacheAndMembership": 1672,
+        "collect34Depths": 6109,
+        "compareDigestAndChecksum": 669,
+        "accept": 26,
+        "afterAccept": 892
+      },
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "OVER": {
+          "count": 23,
+          "gas": 414
+        },
+        "XCPU": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 3,
+          "gas": 54
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 306
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "PUSHINT": {
+          "count": 6,
+          "gas": 185
+        },
+        "LESS": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCHG": {
+          "count": 13,
+          "gas": 234
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "SWAP": {
+          "count": 13,
+          "gas": 234
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSLICE": {
+          "count": 2,
+          "gas": 36
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "RSHIFT": {
+          "count": 4,
+          "gas": 104
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDS": {
+          "count": 1,
+          "gas": 18
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDSLICEX": {
+          "count": 2,
+          "gas": 52
+        },
+        "XCTOS": {
+          "count": 16,
+          "gas": 2016
+        },
+        "SDEQ": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFIDX": {
+          "count": 46,
+          "gas": 1196
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 15,
+          "gas": 510
+        },
+        "implicit JMPREF": {
+          "count": 2,
+          "gas": 220
+        },
+        "SHR/MOD": {
+          "count": 3,
+          "gas": 102
+        },
+        "PLDREFVAR": {
+          "count": 3,
+          "gas": 78
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 62
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "STUR": {
+          "count": 34,
+          "gas": 1156
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "BTOS": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "ACCEPT": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 2,
+          "gas": 36
+        },
+        "STU": {
+          "count": 3,
+          "gas": 78
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "DROP": {
+          "count": 1,
+          "gas": 18
+        },
+        "NIP": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        },
+        "POP": {
+          "count": 1,
+          "gas": 26
+        }
+      }
+    },
+    "fill": {
+      "instructionsWithGasReading": 130,
+      "stages": {},
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "INMSG_BOUNCED": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 6,
+          "gas": 172
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SEMPTY": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHCONT": {
+          "count": 4,
+          "gas": 72
+        },
+        "IFJMP": {
+          "count": 2,
+          "gas": 36
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "PUSHINT": {
+          "count": 10,
+          "gas": 297
+        },
+        "LDSLICEX": {
+          "count": 4,
+          "gas": 104
+        },
+        "ENDS": {
+          "count": 2,
+          "gas": 36
+        },
+        "XCHG": {
+          "count": 10,
+          "gas": 180
+        },
+        "RSHIFT": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 7,
+          "gas": 126
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 282
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "IFJMPREF": {
+          "count": 1,
+          "gas": 126
+        },
+        "POP": {
+          "count": 2,
+          "gas": 44
+        },
+        "PUSH2": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 1,
+          "gas": 18
+        },
+        "OVER": {
+          "count": 3,
+          "gas": 54
+        },
+        "OR": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCTOS": {
+          "count": 3,
+          "gas": 378
+        },
+        "XCPU": {
+          "count": 1,
+          "gas": 26
+        },
+        "SDEQ": {
+          "count": 3,
+          "gas": 78
+        },
+        "PLDREFIDX": {
+          "count": 1,
+          "gas": 26
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFVAR": {
+          "count": 2,
+          "gas": 52
+        },
+        "SWAP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SHR/MOD": {
+          "count": 1,
+          "gas": 34
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STSLICECONST": {
+          "count": 2,
+          "gas": 48
+        },
+        "CHASHIX": {
+          "count": 1,
+          "gas": 26
+        },
+        "STUR": {
+          "count": 1,
+          "gas": 34
+        },
+        "BTOS": {
+          "count": 2,
+          "gas": 52
+        },
+        "PUSH3": {
+          "count": 1,
+          "gas": 34
+        },
+        "CONDSEL": {
+          "count": 1,
+          "gas": 26
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "STU": {
+          "count": 4,
+          "gas": 104
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "DROP": {
+          "count": 1,
+          "gas": 18
+        },
+        "implicit RET": {
+          "count": 2,
+          "gas": 10
+        },
+        "SBITREFS": {
+          "count": 3,
+          "gas": 78
+        },
+        "implicit JMPREF": {
+          "count": 1,
+          "gas": 110
+        },
+        "STSLICE": {
+          "count": 3,
+          "gas": 54
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        }
+      }
+    },
+    "duplicate-fill": {
+      "instructionsWithGasReading": 85,
+      "stages": {},
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "INMSG_BOUNCED": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 3,
+          "gas": 94
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SEMPTY": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHCONT": {
+          "count": 2,
+          "gas": 36
+        },
+        "IFJMP": {
+          "count": 2,
+          "gas": 36
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUSH": {
+          "count": 5,
+          "gas": 98
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "PUSHINT": {
+          "count": 6,
+          "gas": 177
+        },
+        "LDSLICEX": {
+          "count": 4,
+          "gas": 104
+        },
+        "ENDS": {
+          "count": 2,
+          "gas": 36
+        },
+        "XCHG": {
+          "count": 4,
+          "gas": 72
+        },
+        "RSHIFT": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 4,
+          "gas": 72
+        },
+        "THROWIFNOT": {
+          "count": 5,
+          "gas": 170
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "IFJMPREF": {
+          "count": 1,
+          "gas": 126
+        },
+        "POP": {
+          "count": 1,
+          "gas": 18
+        },
+        "PUSH2": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 1,
+          "gas": 18
+        },
+        "OVER": {
+          "count": 2,
+          "gas": 36
+        },
+        "OR": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCTOS": {
+          "count": 3,
+          "gas": 378
+        },
+        "XCPU": {
+          "count": 1,
+          "gas": 26
+        },
+        "SDEQ": {
+          "count": 2,
+          "gas": 52
+        },
+        "PLDREFIDX": {
+          "count": 1,
+          "gas": 26
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFVAR": {
+          "count": 2,
+          "gas": 52
+        },
+        "SWAP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SHR/MOD": {
+          "count": 1,
+          "gas": 34
+        },
+        "NEWC": {
+          "count": 1,
+          "gas": 18
+        },
+        "STSLICECONST": {
+          "count": 1,
+          "gas": 24
+        },
+        "CHASHIX": {
+          "count": 1,
+          "gas": 26
+        },
+        "STUR": {
+          "count": 1,
+          "gas": 34
+        },
+        "BTOS": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSH3": {
+          "count": 1,
+          "gas": 34
+        },
+        "CONDSEL": {
+          "count": 1,
+          "gas": 26
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "BLKDROP": {
+          "count": 1,
+          "gas": 26
+        },
+        "implicit RET": {
+          "count": 1,
+          "gas": 5
+        }
+      }
+    },
+    "promote": {
+      "instructionsWithGasReading": 335,
+      "stages": {
+        "dispatchStateRequestDigest": 1222,
+        "cacheAndMembership": 1672,
+        "collect34Depths": 6109,
+        "compareDigestAndChecksum": 669,
+        "accept": 26,
+        "afterAccept": 1030
+      },
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "OVER": {
+          "count": 23,
+          "gas": 414
+        },
+        "XCPU": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 3,
+          "gas": 54
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 306
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "PUSHINT": {
+          "count": 7,
+          "gas": 203
+        },
+        "LESS": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCHG": {
+          "count": 13,
+          "gas": 234
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "NEWC": {
+          "count": 4,
+          "gas": 72
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "SWAP": {
+          "count": 13,
+          "gas": 234
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSLICE": {
+          "count": 3,
+          "gas": 54
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "RSHIFT": {
+          "count": 4,
+          "gas": 104
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDS": {
+          "count": 1,
+          "gas": 18
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDSLICEX": {
+          "count": 2,
+          "gas": 52
+        },
+        "XCTOS": {
+          "count": 16,
+          "gas": 2016
+        },
+        "SDEQ": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFIDX": {
+          "count": 46,
+          "gas": 1196
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 15,
+          "gas": 510
+        },
+        "implicit JMPREF": {
+          "count": 2,
+          "gas": 220
+        },
+        "SHR/MOD": {
+          "count": 3,
+          "gas": 102
+        },
+        "PLDREFVAR": {
+          "count": 3,
+          "gas": 78
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 62
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "STUR": {
+          "count": 34,
+          "gas": 1156
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "BTOS": {
+          "count": 2,
+          "gas": 52
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "ACCEPT": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 2,
+          "gas": 36
+        },
+        "STU": {
+          "count": 4,
+          "gas": 104
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "POP": {
+          "count": 2,
+          "gas": 44
+        },
+        "STSLICECONST": {
+          "count": 1,
+          "gas": 24
+        },
+        "STSLICER": {
+          "count": 1,
+          "gas": 26
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        }
+      }
+    },
+    "fill-current-again": {
+      "instructionsWithGasReading": 85,
+      "stages": {},
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "INMSG_BOUNCED": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 3,
+          "gas": 94
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SEMPTY": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHCONT": {
+          "count": 2,
+          "gas": 36
+        },
+        "IFJMP": {
+          "count": 2,
+          "gas": 36
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUSH": {
+          "count": 5,
+          "gas": 98
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "PUSHINT": {
+          "count": 6,
+          "gas": 177
+        },
+        "LDSLICEX": {
+          "count": 4,
+          "gas": 104
+        },
+        "ENDS": {
+          "count": 2,
+          "gas": 36
+        },
+        "XCHG": {
+          "count": 4,
+          "gas": 72
+        },
+        "RSHIFT": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 4,
+          "gas": 72
+        },
+        "THROWIFNOT": {
+          "count": 5,
+          "gas": 170
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "IFJMPREF": {
+          "count": 1,
+          "gas": 126
+        },
+        "POP": {
+          "count": 1,
+          "gas": 18
+        },
+        "PUSH2": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 1,
+          "gas": 18
+        },
+        "OVER": {
+          "count": 2,
+          "gas": 36
+        },
+        "OR": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCTOS": {
+          "count": 3,
+          "gas": 378
+        },
+        "XCPU": {
+          "count": 1,
+          "gas": 26
+        },
+        "SDEQ": {
+          "count": 2,
+          "gas": 52
+        },
+        "PLDREFIDX": {
+          "count": 1,
+          "gas": 26
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFVAR": {
+          "count": 2,
+          "gas": 52
+        },
+        "SWAP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SHR/MOD": {
+          "count": 1,
+          "gas": 34
+        },
+        "NEWC": {
+          "count": 1,
+          "gas": 18
+        },
+        "STSLICECONST": {
+          "count": 1,
+          "gas": 24
+        },
+        "CHASHIX": {
+          "count": 1,
+          "gas": 26
+        },
+        "STUR": {
+          "count": 1,
+          "gas": 34
+        },
+        "BTOS": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSH3": {
+          "count": 1,
+          "gas": 34
+        },
+        "CONDSEL": {
+          "count": 1,
+          "gas": 26
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "BLKDROP": {
+          "count": 1,
+          "gas": 26
+        },
+        "implicit RET": {
+          "count": 1,
+          "gas": 5
+        }
+      }
+    },
+    "hit-promoted": {
+      "instructionsWithGasReading": 329,
+      "stages": {
+        "dispatchStateRequestDigest": 1222,
+        "cacheAndMembership": 1672,
+        "collect34Depths": 6109,
+        "compareDigestAndChecksum": 669,
+        "accept": 26,
+        "afterAccept": 892
+      },
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "OVER": {
+          "count": 23,
+          "gas": 414
+        },
+        "XCPU": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 3,
+          "gas": 54
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 306
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "PUSHINT": {
+          "count": 6,
+          "gas": 185
+        },
+        "LESS": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCHG": {
+          "count": 13,
+          "gas": 234
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "SWAP": {
+          "count": 13,
+          "gas": 234
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSLICE": {
+          "count": 2,
+          "gas": 36
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "RSHIFT": {
+          "count": 4,
+          "gas": 104
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDS": {
+          "count": 1,
+          "gas": 18
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDSLICEX": {
+          "count": 2,
+          "gas": 52
+        },
+        "XCTOS": {
+          "count": 16,
+          "gas": 2016
+        },
+        "SDEQ": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFIDX": {
+          "count": 46,
+          "gas": 1196
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 15,
+          "gas": 510
+        },
+        "implicit JMPREF": {
+          "count": 2,
+          "gas": 220
+        },
+        "SHR/MOD": {
+          "count": 3,
+          "gas": 102
+        },
+        "PLDREFVAR": {
+          "count": 3,
+          "gas": 78
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 62
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "STUR": {
+          "count": 34,
+          "gas": 1156
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "BTOS": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "ACCEPT": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 2,
+          "gas": 36
+        },
+        "STU": {
+          "count": 3,
+          "gas": 78
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "DROP": {
+          "count": 1,
+          "gas": 18
+        },
+        "NIP": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        },
+        "POP": {
+          "count": 1,
+          "gas": 26
+        }
+      }
+    },
+    "fill-next": {
+      "instructionsWithGasReading": 130,
+      "stages": {},
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "INMSG_BOUNCED": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 6,
+          "gas": 172
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SEMPTY": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHCONT": {
+          "count": 4,
+          "gas": 72
+        },
+        "IFJMP": {
+          "count": 2,
+          "gas": 36
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "PUSHINT": {
+          "count": 10,
+          "gas": 297
+        },
+        "LDSLICEX": {
+          "count": 4,
+          "gas": 104
+        },
+        "ENDS": {
+          "count": 2,
+          "gas": 36
+        },
+        "XCHG": {
+          "count": 10,
+          "gas": 180
+        },
+        "RSHIFT": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 7,
+          "gas": 126
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 282
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "IFJMPREF": {
+          "count": 1,
+          "gas": 126
+        },
+        "POP": {
+          "count": 2,
+          "gas": 44
+        },
+        "PUSH2": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 1,
+          "gas": 18
+        },
+        "OVER": {
+          "count": 3,
+          "gas": 54
+        },
+        "OR": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCTOS": {
+          "count": 3,
+          "gas": 378
+        },
+        "XCPU": {
+          "count": 1,
+          "gas": 26
+        },
+        "SDEQ": {
+          "count": 3,
+          "gas": 78
+        },
+        "PLDREFIDX": {
+          "count": 1,
+          "gas": 26
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFVAR": {
+          "count": 2,
+          "gas": 52
+        },
+        "SWAP": {
+          "count": 2,
+          "gas": 36
+        },
+        "SHR/MOD": {
+          "count": 1,
+          "gas": 34
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STSLICECONST": {
+          "count": 2,
+          "gas": 48
+        },
+        "CHASHIX": {
+          "count": 1,
+          "gas": 26
+        },
+        "STUR": {
+          "count": 1,
+          "gas": 34
+        },
+        "BTOS": {
+          "count": 2,
+          "gas": 52
+        },
+        "PUSH3": {
+          "count": 1,
+          "gas": 34
+        },
+        "CONDSEL": {
+          "count": 1,
+          "gas": 26
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "STU": {
+          "count": 4,
+          "gas": 104
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "DROP": {
+          "count": 1,
+          "gas": 18
+        },
+        "implicit RET": {
+          "count": 2,
+          "gas": 10
+        },
+        "SBITREFS": {
+          "count": 3,
+          "gas": 78
+        },
+        "implicit JMPREF": {
+          "count": 1,
+          "gas": 110
+        },
+        "STSLICE": {
+          "count": 3,
+          "gas": 54
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        }
+      }
+    },
+    "last-ordinary-key": {
+      "instructionsWithGasReading": 329,
+      "stages": {
+        "dispatchStateRequestDigest": 1222,
+        "cacheAndMembership": 1672,
+        "collect34Depths": 6109,
+        "compareDigestAndChecksum": 669,
+        "accept": 26,
+        "afterAccept": 892
+      },
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "OVER": {
+          "count": 23,
+          "gas": 414
+        },
+        "XCPU": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 3,
+          "gas": 54
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 306
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "PUSHINT": {
+          "count": 6,
+          "gas": 185
+        },
+        "LESS": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCHG": {
+          "count": 13,
+          "gas": 234
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "SWAP": {
+          "count": 13,
+          "gas": 234
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSLICE": {
+          "count": 2,
+          "gas": 36
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "RSHIFT": {
+          "count": 4,
+          "gas": 104
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDS": {
+          "count": 1,
+          "gas": 18
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDSLICEX": {
+          "count": 2,
+          "gas": 52
+        },
+        "XCTOS": {
+          "count": 16,
+          "gas": 2016
+        },
+        "SDEQ": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFIDX": {
+          "count": 46,
+          "gas": 1196
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 15,
+          "gas": 510
+        },
+        "implicit JMPREF": {
+          "count": 2,
+          "gas": 220
+        },
+        "SHR/MOD": {
+          "count": 3,
+          "gas": 102
+        },
+        "PLDREFVAR": {
+          "count": 3,
+          "gas": 78
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 62
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "STUR": {
+          "count": 34,
+          "gas": 1156
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "BTOS": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "ACCEPT": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 2,
+          "gas": 36
+        },
+        "STU": {
+          "count": 3,
+          "gas": 78
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "DROP": {
+          "count": 1,
+          "gas": 18
+        },
+        "NIP": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        },
+        "POP": {
+          "count": 1,
+          "gas": 26
+        }
+      }
+    },
+    "far-command": {
+      "instructionsWithGasReading": 442,
+      "stages": {},
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "INMSG_BOUNCED": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 22,
+          "gas": 716
+        },
+        "DUP": {
+          "count": 4,
+          "gas": 72
+        },
+        "SEMPTY": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 54
+        },
+        "IFJMP": {
+          "count": 1,
+          "gas": 18
+        },
+        "LDU": {
+          "count": 12,
+          "gas": 312
+        },
+        "PUSH": {
+          "count": 12,
+          "gas": 224
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "PUSHINT": {
+          "count": 17,
+          "gas": 505
+        },
+        "LDSLICEX": {
+          "count": 6,
+          "gas": 156
+        },
+        "ENDS": {
+          "count": 3,
+          "gas": 54
+        },
+        "XCHG": {
+          "count": 22,
+          "gas": 396
+        },
+        "RSHIFT": {
+          "count": 6,
+          "gas": 156
+        },
+        "EQUAL": {
+          "count": 9,
+          "gas": 162
+        },
+        "THROWIFNOT": {
+          "count": 18,
+          "gas": 588
+        },
+        "LDREF": {
+          "count": 3,
+          "gas": 54
+        },
+        "IFJMPREF": {
+          "count": 1,
+          "gas": 26
+        },
+        "POP": {
+          "count": 3,
+          "gas": 62
+        },
+        "INC": {
+          "count": 3,
+          "gas": 54
+        },
+        "LESS": {
+          "count": 2,
+          "gas": 36
+        },
+        "SWAP": {
+          "count": 17,
+          "gas": 306
+        },
+        "XCTOS": {
+          "count": 20,
+          "gas": 2520
+        },
+        "XCPU": {
+          "count": 3,
+          "gas": 78
+        },
+        "SDEQ": {
+          "count": 2,
+          "gas": 52
+        },
+        "PLDREFIDX": {
+          "count": 47,
+          "gas": 1222
+        },
+        "CLEVELMASK": {
+          "count": 2,
+          "gas": 52
+        },
+        "LESSINT": {
+          "count": 2,
+          "gas": 52
+        },
+        "implicit JMPREF": {
+          "count": 3,
+          "gas": 330
+        },
+        "PLDREFVAR": {
+          "count": 5,
+          "gas": 130
+        },
+        "SHR/MOD": {
+          "count": 4,
+          "gas": 136
+        },
+        "NEWC": {
+          "count": 6,
+          "gas": 108
+        },
+        "STSLICECONST": {
+          "count": 2,
+          "gas": 48
+        },
+        "CHASHIX": {
+          "count": 1,
+          "gas": 26
+        },
+        "STUR": {
+          "count": 35,
+          "gas": 1190
+        },
+        "BTOS": {
+          "count": 4,
+          "gas": 104
+        },
+        "STU": {
+          "count": 7,
+          "gas": 182
+        },
+        "OVER": {
+          "count": 26,
+          "gas": 468
+        },
+        "SBITREFS": {
+          "count": 3,
+          "gas": 78
+        },
+        "STSLICE": {
+          "count": 5,
+          "gas": 90
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHREFCONT": {
+          "count": 1,
+          "gas": 118
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "DROP": {
+          "count": 1,
+          "gas": 18
+        },
+        "NIP": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        }
+      }
+    },
+    "nonce-selection": {
+      "instructionsWithGasReading": 329,
+      "stages": {
+        "dispatchStateRequestDigest": 1222,
+        "cacheAndMembership": 1672,
+        "collect34Depths": 6109,
+        "compareDigestAndChecksum": 669,
+        "accept": 26,
+        "afterAccept": 892
+      },
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "OVER": {
+          "count": 23,
+          "gas": 414
+        },
+        "XCPU": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 3,
+          "gas": 54
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 306
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "PUSHINT": {
+          "count": 6,
+          "gas": 185
+        },
+        "LESS": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCHG": {
+          "count": 13,
+          "gas": 234
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "SWAP": {
+          "count": 13,
+          "gas": 234
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSLICE": {
+          "count": 2,
+          "gas": 36
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "RSHIFT": {
+          "count": 4,
+          "gas": 104
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDS": {
+          "count": 1,
+          "gas": 18
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDSLICEX": {
+          "count": 2,
+          "gas": 52
+        },
+        "XCTOS": {
+          "count": 16,
+          "gas": 2016
+        },
+        "SDEQ": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFIDX": {
+          "count": 46,
+          "gas": 1196
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 15,
+          "gas": 510
+        },
+        "implicit JMPREF": {
+          "count": 2,
+          "gas": 220
+        },
+        "SHR/MOD": {
+          "count": 3,
+          "gas": 102
+        },
+        "PLDREFVAR": {
+          "count": 3,
+          "gas": 78
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 62
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "STUR": {
+          "count": 34,
+          "gas": 1156
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "BTOS": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "ACCEPT": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 2,
+          "gas": 36
+        },
+        "STU": {
+          "count": 3,
+          "gas": 78
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "DROP": {
+          "count": 1,
+          "gas": 18
+        },
+        "NIP": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        },
+        "POP": {
+          "count": 1,
+          "gas": 26
+        }
+      }
+    },
+    "hit-credit-10000": {
+      "instructionsWithGasReading": 329,
+      "stages": {
+        "dispatchStateRequestDigest": 1222,
+        "cacheAndMembership": 1672,
+        "collect34Depths": 6109,
+        "compareDigestAndChecksum": 669,
+        "accept": 26,
+        "afterAccept": 892
+      },
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "OVER": {
+          "count": 23,
+          "gas": 414
+        },
+        "XCPU": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 3,
+          "gas": 54
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 306
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "PUSHINT": {
+          "count": 6,
+          "gas": 185
+        },
+        "LESS": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCHG": {
+          "count": 13,
+          "gas": 234
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "SWAP": {
+          "count": 13,
+          "gas": 234
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSLICE": {
+          "count": 2,
+          "gas": 36
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "RSHIFT": {
+          "count": 4,
+          "gas": 104
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDS": {
+          "count": 1,
+          "gas": 18
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDSLICEX": {
+          "count": 2,
+          "gas": 52
+        },
+        "XCTOS": {
+          "count": 16,
+          "gas": 2016
+        },
+        "SDEQ": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFIDX": {
+          "count": 46,
+          "gas": 1196
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 15,
+          "gas": 510
+        },
+        "implicit JMPREF": {
+          "count": 2,
+          "gas": 220
+        },
+        "SHR/MOD": {
+          "count": 3,
+          "gas": 102
+        },
+        "PLDREFVAR": {
+          "count": 3,
+          "gas": 78
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 62
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "STUR": {
+          "count": 34,
+          "gas": 1156
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "BTOS": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "ACCEPT": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 2,
+          "gas": 36
+        },
+        "STU": {
+          "count": 3,
+          "gas": 78
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "DROP": {
+          "count": 1,
+          "gas": 18
+        },
+        "NIP": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        },
+        "POP": {
+          "count": 1,
+          "gas": 26
+        }
+      }
+    },
+    "hit-credit-9698": {
+      "instructionsWithGasReading": 329,
+      "stages": {
+        "dispatchStateRequestDigest": 1222,
+        "cacheAndMembership": 1672,
+        "collect34Depths": 6109,
+        "compareDigestAndChecksum": 669,
+        "accept": 26,
+        "afterAccept": 892
+      },
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "OVER": {
+          "count": 23,
+          "gas": 414
+        },
+        "XCPU": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 3,
+          "gas": 54
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 306
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "PUSHINT": {
+          "count": 6,
+          "gas": 185
+        },
+        "LESS": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCHG": {
+          "count": 13,
+          "gas": 234
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "NEWC": {
+          "count": 3,
+          "gas": 54
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "SWAP": {
+          "count": 13,
+          "gas": 234
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSLICE": {
+          "count": 2,
+          "gas": 36
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "RSHIFT": {
+          "count": 4,
+          "gas": 104
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDS": {
+          "count": 1,
+          "gas": 18
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDSLICEX": {
+          "count": 2,
+          "gas": 52
+        },
+        "XCTOS": {
+          "count": 16,
+          "gas": 2016
+        },
+        "SDEQ": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFIDX": {
+          "count": 46,
+          "gas": 1196
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 15,
+          "gas": 510
+        },
+        "implicit JMPREF": {
+          "count": 2,
+          "gas": 220
+        },
+        "SHR/MOD": {
+          "count": 3,
+          "gas": 102
+        },
+        "PLDREFVAR": {
+          "count": 3,
+          "gas": 78
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 62
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "STUR": {
+          "count": 34,
+          "gas": 1156
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "BTOS": {
+          "count": 1,
+          "gas": 26
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "ACCEPT": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 2,
+          "gas": 36
+        },
+        "STU": {
+          "count": 3,
+          "gas": 78
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "DROP": {
+          "count": 1,
+          "gas": 18
+        },
+        "NIP": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        },
+        "POP": {
+          "count": 1,
+          "gas": 26
+        }
+      }
+    },
+    "cross-credit-10000": {
+      "instructionsWithGasReading": 335,
+      "stages": {
+        "dispatchStateRequestDigest": 1222,
+        "cacheAndMembership": 1672,
+        "collect34Depths": 6109,
+        "compareDigestAndChecksum": 669,
+        "accept": 26,
+        "afterAccept": 1030
+      },
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "OVER": {
+          "count": 23,
+          "gas": 414
+        },
+        "XCPU": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 3,
+          "gas": 54
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 306
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "PUSHINT": {
+          "count": 7,
+          "gas": 203
+        },
+        "LESS": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCHG": {
+          "count": 13,
+          "gas": 234
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "NEWC": {
+          "count": 4,
+          "gas": 72
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "SWAP": {
+          "count": 13,
+          "gas": 234
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSLICE": {
+          "count": 3,
+          "gas": 54
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "RSHIFT": {
+          "count": 4,
+          "gas": 104
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDS": {
+          "count": 1,
+          "gas": 18
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDSLICEX": {
+          "count": 2,
+          "gas": 52
+        },
+        "XCTOS": {
+          "count": 16,
+          "gas": 2016
+        },
+        "SDEQ": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFIDX": {
+          "count": 46,
+          "gas": 1196
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 15,
+          "gas": 510
+        },
+        "implicit JMPREF": {
+          "count": 2,
+          "gas": 220
+        },
+        "SHR/MOD": {
+          "count": 3,
+          "gas": 102
+        },
+        "PLDREFVAR": {
+          "count": 3,
+          "gas": 78
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 62
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "STUR": {
+          "count": 34,
+          "gas": 1156
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "BTOS": {
+          "count": 2,
+          "gas": 52
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "ACCEPT": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 2,
+          "gas": 36
+        },
+        "STU": {
+          "count": 4,
+          "gas": 104
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "POP": {
+          "count": 2,
+          "gas": 44
+        },
+        "STSLICECONST": {
+          "count": 1,
+          "gas": 24
+        },
+        "STSLICER": {
+          "count": 1,
+          "gas": 26
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        }
+      }
+    },
+    "cross-credit-9698": {
+      "instructionsWithGasReading": 335,
+      "stages": {
+        "dispatchStateRequestDigest": 1222,
+        "cacheAndMembership": 1672,
+        "collect34Depths": 6109,
+        "compareDigestAndChecksum": 669,
+        "accept": 26,
+        "afterAccept": 1030
+      },
+      "histogram": {
+        "SETCP": {
+          "count": 1,
+          "gas": 26
+        },
+        "DICTPUSHCONST": {
+          "count": 1,
+          "gas": 34
+        },
+        "DICTIGETJMPZ": {
+          "count": 1,
+          "gas": 226
+        },
+        "PUSH": {
+          "count": 7,
+          "gas": 134
+        },
+        "CTOS": {
+          "count": 1,
+          "gas": 118
+        },
+        "LDU": {
+          "count": 6,
+          "gas": 156
+        },
+        "PUXC": {
+          "count": 3,
+          "gas": 78
+        },
+        "LDSLICE": {
+          "count": 1,
+          "gas": 26
+        },
+        "OVER": {
+          "count": 23,
+          "gas": 414
+        },
+        "XCPU": {
+          "count": 2,
+          "gas": 52
+        },
+        "EQUAL": {
+          "count": 3,
+          "gas": 54
+        },
+        "THROWIFNOT": {
+          "count": 9,
+          "gas": 306
+        },
+        "GEQ": {
+          "count": 1,
+          "gas": 18
+        },
+        "DUP": {
+          "count": 2,
+          "gas": 36
+        },
+        "PUSHINT": {
+          "count": 7,
+          "gas": 203
+        },
+        "LESS": {
+          "count": 1,
+          "gas": 18
+        },
+        "XCHG": {
+          "count": 13,
+          "gas": 234
+        },
+        "PLDU": {
+          "count": 2,
+          "gas": 68
+        },
+        "NOW": {
+          "count": 1,
+          "gas": 26
+        },
+        "GREATER": {
+          "count": 1,
+          "gas": 18
+        },
+        "GLOBALID": {
+          "count": 1,
+          "gas": 26
+        },
+        "NEWC": {
+          "count": 4,
+          "gas": 72
+        },
+        "STI": {
+          "count": 1,
+          "gas": 26
+        },
+        "MYADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "SWAP": {
+          "count": 13,
+          "gas": 234
+        },
+        "STSTDADDR": {
+          "count": 1,
+          "gas": 26
+        },
+        "STSLICE": {
+          "count": 3,
+          "gas": 54
+        },
+        "HASHBU": {
+          "count": 1,
+          "gas": 26
+        },
+        "RSHIFT": {
+          "count": 4,
+          "gas": 104
+        },
+        "SUB": {
+          "count": 2,
+          "gas": 36
+        },
+        "UFITS": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDREF": {
+          "count": 1,
+          "gas": 18
+        },
+        "ENDS": {
+          "count": 1,
+          "gas": 18
+        },
+        "MUL": {
+          "count": 1,
+          "gas": 18
+        },
+        "SDSKIPFIRST": {
+          "count": 1,
+          "gas": 26
+        },
+        "LDSLICEX": {
+          "count": 2,
+          "gas": 52
+        },
+        "XCTOS": {
+          "count": 16,
+          "gas": 2016
+        },
+        "SDEQ": {
+          "count": 1,
+          "gas": 26
+        },
+        "PLDREFIDX": {
+          "count": 46,
+          "gas": 1196
+        },
+        "CLEVELMASK": {
+          "count": 1,
+          "gas": 26
+        },
+        "LESSINT": {
+          "count": 1,
+          "gas": 26
+        },
+        "THROWIF": {
+          "count": 15,
+          "gas": 510
+        },
+        "implicit JMPREF": {
+          "count": 2,
+          "gas": 220
+        },
+        "SHR/MOD": {
+          "count": 3,
+          "gas": 102
+        },
+        "PLDREFVAR": {
+          "count": 3,
+          "gas": 78
+        },
+        "PUSHCONT": {
+          "count": 3,
+          "gas": 62
+        },
+        "REPEAT": {
+          "count": 1,
+          "gas": 18
+        },
+        "TUCK": {
+          "count": 11,
+          "gas": 198
+        },
+        "CDEPTH": {
+          "count": 34,
+          "gas": 884
+        },
+        "STUR": {
+          "count": 34,
+          "gas": 1156
+        },
+        "implicit RET": {
+          "count": 13,
+          "gas": 65
+        },
+        "BTOS": {
+          "count": 2,
+          "gas": 52
+        },
+        "PUSHPOW2DEC": {
+          "count": 3,
+          "gas": 78
+        },
+        "XOR": {
+          "count": 1,
+          "gas": 18
+        },
+        "2DUP": {
+          "count": 1,
+          "gas": 18
+        },
+        "AND": {
+          "count": 2,
+          "gas": 36
+        },
+        "ROT": {
+          "count": 1,
+          "gas": 18
+        },
+        "ADD": {
+          "count": 1,
+          "gas": 18
+        },
+        "DIV/MOD": {
+          "count": 1,
+          "gas": 26
+        },
+        "XCHG2": {
+          "count": 2,
+          "gas": 52
+        },
+        "ACCEPT": {
+          "count": 1,
+          "gas": 26
+        },
+        "INC": {
+          "count": 2,
+          "gas": 36
+        },
+        "STU": {
+          "count": 4,
+          "gas": 104
+        },
+        "IFELSE": {
+          "count": 1,
+          "gas": 18
+        },
+        "POP": {
+          "count": 2,
+          "gas": 44
+        },
+        "STSLICECONST": {
+          "count": 1,
+          "gas": 24
+        },
+        "STSLICER": {
+          "count": 1,
+          "gas": 26
+        },
+        "ENDC": {
+          "count": 1,
+          "gas": 518
+        }
+      }
+    }
+  }
+}

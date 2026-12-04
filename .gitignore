@@ -1,0 +1,12 @@
+node_modules/
+.acton/
+build/
+__pycache__/
+wallets.toml
+global.wallets.toml
+.env
+.env.*
+*.seed
+*.reserved
+key-*.boc
+deploy.boc

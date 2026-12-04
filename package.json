@@ -1,0 +1,18 @@
+{
+  "name": "hash-wallet",
+  "version": "1.0.0",
+  "description": "TON external gas-credit benchmark",
+  "scripts": {
+    "test": "acton build && node bench.js && node cache-bench.js",
+    "trace": "acton build && node bench.js --trace",
+    "cache": "acton build && node cache-bench.js"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@ton/core": "^0.63.1",
+    "@ton/crypto": "^3.3.0",
+    "@ton/sandbox": "^0.45.0",
+    "@ton/ton": "^16.3.0"
+  }
+}

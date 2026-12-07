@@ -13,6 +13,10 @@ struct CacheState {
     master: bits264
 }
 
+// Gas for an accepted external command to reach commitContractDataAndActions,
+// with margin. A full successful command measures 12,205.
+const BURN_GAS = 12500
+
 @pure
 fun lowPair(n: int): int
     asm "2 MODPOW2#"
@@ -69,6 +73,10 @@ fun authorize(body: slice, initial: cell, external: bool) {
     c = indexedRef(ordinary(c), lowPair(key));
     verifyChains(c, digest);
     if (external) {
+        // After ACCEPT the gas limit is the balance. If it ran out before the
+        // commit below, the message would land without burning the key while
+        // its signature became public. Refuse instead, before ACCEPT.
+        assert (contract.getOriginalBalance() >= calculateGasFee(BASECHAIN, BURN_GAS)) throw 112;
         acceptExternalMessage();
     }
     var updated = beginCell().storeUint(key + 1, 10).storeUint(block, 8);
